@@ -1,12 +1,14 @@
 {
-  "lastUpdate": "2026/11/30 07:19:35",
+  "lastUpdate": "2026/12/01 14:09:24",
   "charts": {
     "languageDistribution": {
       "Rust": 3,
-      "Python": 3,
+      "Assembly": 1,
       "TypeScript": 1,
       "Swift": 1,
-      "C#": 2
+      "Python": 2,
+      "C#": 1,
+      "Haskell": 1
     },
     "starGrowth": {}
   },
@@ -22,8 +24,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 9850,
-          "forks": 3009
+          "totalStars": 11278,
+          "forks": 3327
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/361337194?v=4"
@@ -37,33 +39,33 @@
         "name": "alesha-pro/llm.asm",
         "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
         "language": {
-          "name": "Python",
-          "color": "text-blue-500"
+          "name": "Assembly",
+          "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3843,
-          "forks": 597
+          "totalStars": 4444,
+          "forks": 689
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/68546545?v=4"
         ],
         "tags": [
-          "#Python"
+          "#Assembly"
         ]
       },
       {
         "rank": 3,
         "name": "nexu-io/opengame",
-        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D games, playable ads & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
         "language": {
           "name": "TypeScript",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3827,
-          "forks": 585
+          "totalStars": 4419,
+          "forks": 676
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263625318?v=4"
@@ -82,8 +84,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3655,
-          "forks": 797
+          "totalStars": 4408,
+          "forks": 1213
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/120629904?v=4"
@@ -94,26 +96,6 @@
       },
       {
         "rank": 5,
-        "name": "fxceless/victory-fork",
-        "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-        "language": {
-          "name": "Rust",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 3398,
-          "forks": 1016
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/36782933?v=4"
-        ],
-        "tags": [
-          "#Rust"
-        ]
-      },
-      {
-        "rank": 6,
         "name": "gary23w/f-ck_data_brokers",
         "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
         "language": {
@@ -122,8 +104,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2417,
-          "forks": 271
+          "totalStars": 3456,
+          "forks": 349
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/61893883?v=4"
@@ -133,7 +115,47 @@
         ]
       },
       {
+        "rank": 6,
+        "name": "QuixiAI/nvdriver",
+        "description": "暂无描述",
+        "language": {
+          "name": "Rust",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 2844,
+          "forks": 278
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/155425657?v=4"
+        ],
+        "tags": [
+          "#Rust"
+        ]
+      },
+      {
         "rank": 7,
+        "name": "readmet3xt-lab/foxhound",
+        "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+        "language": {
+          "name": "Rust",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 2325,
+          "forks": 344
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/238408149?v=4"
+        ],
+        "tags": [
+          "#Rust"
+        ]
+      },
+      {
+        "rank": 8,
         "name": "Leaf82770/windows-mica-backdrop-customizer",
         "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
         "language": {
@@ -142,7 +164,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1883,
+          "totalStars": 2134,
           "forks": 1
         },
         "contributors": [
@@ -153,7 +175,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "quartzdev666/windows-pdf-editor",
         "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
         "language": {
@@ -162,7 +184,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1838,
+          "totalStars": 2114,
           "forks": 1
         },
         "contributors": [
@@ -173,69 +195,29 @@
         ]
       },
       {
-        "rank": 9,
-        "name": "Codelab781/windows-clipboard-sync-manager",
-        "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
-        "language": {
-          "name": "C#",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1816,
-          "forks": 0
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/361642253?v=4"
-        ],
-        "tags": [
-          "#C#"
-        ]
-      },
-      {
         "rank": 10,
-        "name": "ZigZagBoi1/ScarlettPort",
-        "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+        "name": "hollow-445/windows-keyboard-manager",
+        "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
         "language": {
-          "name": "Rust",
+          "name": "Haskell",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1756,
-          "forks": 242
+          "totalStars": 2034,
+          "forks": 1
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/66926735?v=4"
+          "https://avatars.githubusercontent.com/u/358397851?v=4"
         ],
         "tags": [
-          "#Rust"
+          "#Haskell"
         ]
       }
     ],
     "Python": [
       {
         "rank": 1,
-        "name": "alesha-pro/llm.asm",
-        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 3843,
-          "forks": 597
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/68546545?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 2,
         "name": "gary23w/f-ck_data_brokers",
         "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
         "language": {
@@ -244,8 +226,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2417,
-          "forks": 271
+          "totalStars": 3456,
+          "forks": 349
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/61893883?v=4"
@@ -255,7 +237,7 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 2,
         "name": "quartzdev666/windows-pdf-editor",
         "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
         "language": {
@@ -264,7 +246,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1838,
+          "totalStars": 2114,
           "forks": 1
         },
         "contributors": [
@@ -275,20 +257,40 @@
         ]
       },
       {
-        "rank": 4,
-        "name": "syscall879/nsp-box-emulator-x64",
-        "description": "NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1).",
+        "rank": 3,
+        "name": "Glyph209/multiworld-game-randomizer-windows",
+        "description": "Free open-source multiworld game randomizer for Windows with multiplayer item sharing and cross-game adventures.",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 794,
-          "forks": 1
+          "totalStars": 1202,
+          "forks": 0
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357217634?v=4"
+          "https://avatars.githubusercontent.com/u/358657078?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "Nest5599/windows-pdf-editor",
+        "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, and rearrange PDF pages with an intuitive GUI.",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1193,
+          "forks": 0
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/360294957?v=4"
         ],
         "tags": [
           "#Python"
@@ -296,19 +298,19 @@
       },
       {
         "rank": 5,
-        "name": "chunkbuffer/gemma-3-local-ai-win64",
-        "description": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
+        "name": "Lab27682/rimworld-mod-manager-windows",
+        "description": "Free open-source RimWorld mod manager for Windows with automatic mod sorting, load order management, and mod organization.",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 793,
-          "forks": 1
+          "totalStars": 1165,
+          "forks": 0
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357677645?v=4"
+          "https://avatars.githubusercontent.com/u/362364652?v=4"
         ],
         "tags": [
           "#Python"
@@ -316,19 +318,19 @@
       },
       {
         "rank": 6,
-        "name": "sparktart87/localsend-pro",
-        "description": "LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).",
+        "name": "baidu/Unlimited-SVG",
+        "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 727,
-          "forks": 1
+          "totalStars": 928,
+          "forks": 55
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357201049?v=4"
+          "https://avatars.githubusercontent.com/u/13245940?v=4"
         ],
         "tags": [
           "#Python"
@@ -336,19 +338,19 @@
       },
       {
         "rank": 7,
-        "name": "statorwander4815/reaper-daw",
-        "description": "Reaper DAW — Standalone Windows 10/11 (x64) Reaper DAW portable studio, VST3 audio workstation, and setup package.",
+        "name": "stonemillkeystone33/nsp-box-emulator-x64",
+        "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 714,
-          "forks": 1
+          "totalStars": 681,
+          "forks": 12
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357079465?v=4"
+          "https://avatars.githubusercontent.com/u/357019859?v=4"
         ],
         "tags": [
           "#Python"
@@ -356,19 +358,19 @@
       },
       {
         "rank": 8,
-        "name": "Graysons504/liveportrait-webui",
-        "description": "LivePortrait — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.5.5).",
+        "name": "oatraven/pro-tools-audio-x64",
+        "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 663,
-          "forks": 1
+          "totalStars": 672,
+          "forks": 17
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357552649?v=4"
+          "https://avatars.githubusercontent.com/u/357053326?v=4"
         ],
         "tags": [
           "#Python"
@@ -376,19 +378,19 @@
       },
       {
         "rank": 9,
-        "name": "mays69426/oobabooga-webui",
-        "description": "Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
+        "name": "eelbaz/Recursive-Self-Improving-Loopers",
+        "description": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 663,
-          "forks": 1
+          "totalStars": 633,
+          "forks": 88
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/356818703?v=4"
+          "https://avatars.githubusercontent.com/u/3819513?v=4"
         ],
         "tags": [
           "#Python"
@@ -396,19 +398,19 @@
       },
       {
         "rank": 10,
-        "name": "stellarr-studio/kelvaroq",
-        "description": "Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.",
+        "name": "Robbyant/lingbot-map-v2",
+        "description": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 658,
-          "forks": 140
+          "totalStars": 599,
+          "forks": 24
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/360379433?v=4"
+          "https://avatars.githubusercontent.com/u/212647524?v=4"
         ],
         "tags": [
           "#Python"
@@ -426,8 +428,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 666,
-          "forks": 74
+          "totalStars": 727,
+          "forks": 89
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/110087282?v=4"
@@ -446,8 +448,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 556,
-          "forks": 118
+          "totalStars": 617,
+          "forks": 130
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/88717125?v=4"
@@ -459,15 +461,15 @@
       {
         "rank": 3,
         "name": "Fanch-hui/agy-lab",
-        "description": "Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
+        "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 481,
-          "forks": 32
+          "totalStars": 555,
+          "forks": 38
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/261723985?v=4"
@@ -486,7 +488,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 460,
+          "totalStars": 474,
           "forks": 3
         },
         "contributors": [
@@ -506,8 +508,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 296,
-          "forks": 40
+          "totalStars": 369,
+          "forks": 44
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/316967716?v=4"
@@ -518,19 +520,19 @@
       },
       {
         "rank": 6,
-        "name": "Magerko/google-unlocked",
-        "description": "Google search DMCA notice viewer for Firefox, Chrome and Edge with local ONNX captcha recognition",
+        "name": "lumtekvn/lumreels",
+        "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 273,
-          "forks": 10
+          "totalStars": 206,
+          "forks": 105
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/192038783?v=4"
+          "https://avatars.githubusercontent.com/u/129154525?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -538,26 +540,6 @@
       },
       {
         "rank": 7,
-        "name": "wangbingnan136/agy-max",
-        "description": "Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Prism optics, context & quota dashboard, multi-account & no-TUN proxy | Antigravity 2.0 满血全能增强工作台",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 183,
-          "forks": 9
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/42114835?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 8,
         "name": "shizaishiwo323/scroll-remote",
         "description": "Scroll-driven web presentation with a phone remote: the projector shows only the 16:9 stage and follows in real time; expiring screen links. Cloudflare Workers + Durable Objects + three.js. 手机遥控的滚动式演示",
         "language": {
@@ -566,11 +548,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 136,
-          "forks": 6
+          "totalStars": 163,
+          "forks": 8
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/248352519?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Amanshakya-code/BitsLogicReelAutomation",
+        "description": "暂无描述",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 147,
+          "forks": 37
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/64690177?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -586,8 +588,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 119,
-          "forks": 22
+          "totalStars": 140,
+          "forks": 23
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/6975667?v=4"
@@ -598,19 +600,19 @@
       },
       {
         "rank": 10,
-        "name": "huangserva/manhattan-free-roam",
-        "description": "Midtown Manhattan you can walk, drive and fly through in the browser (Three.js + OpenStreetMap), plus the Blender pipeline that rendered it as a 60-second 2K film.",
+        "name": "finktheartist/aura-clash-ui",
+        "description": "Twelve web controls with real-time anime fighting-game effects. Drop-in custom elements, WebGL2, no dependencies.",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 118,
-          "forks": 28
+          "totalStars": 126,
+          "forks": 15
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/201197786?v=4"
+          "https://avatars.githubusercontent.com/u/120680146?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -628,8 +630,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1710,
-          "forks": 1
+          "totalStars": 2014,
+          "forks": 2
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/360309724?v=4"
@@ -640,26 +642,6 @@
       },
       {
         "rank": 2,
-        "name": "riveran0226/windows-explorer-blur-mica",
-        "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1651,
-          "forks": 2
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/361635094?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 3,
         "name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
         "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
         "language": {
@@ -668,11 +650,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1641,
+          "totalStars": 1982,
           "forks": 2
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/358015594?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "riveran0226/windows-explorer-blur-mica",
+        "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1948,
+          "forks": 2
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/361635094?v=4"
         ],
         "tags": [
           "#C++"
@@ -688,7 +690,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1420,
+          "totalStars": 1787,
           "forks": 2
         },
         "contributors": [
@@ -700,26 +702,6 @@
       },
       {
         "rank": 5,
-        "name": "Riven-639/windows-dwm-blur-glass-customizer",
-        "description": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1361,
-          "forks": 1
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/357362078?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 6,
         "name": "Red2076-arch/waifu2x-image-upscaler-windows",
         "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
         "language": {
@@ -728,8 +710,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1258,
-          "forks": 1
+          "totalStars": 1685,
+          "forks": 2
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/360289804?v=4"
@@ -739,20 +721,40 @@
         ]
       },
       {
-        "rank": 7,
-        "name": "gatehouse10/elite-dangerous-overlay-x64",
-        "description": "Elite Dangerous — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v3.4.8).",
+        "rank": 6,
+        "name": "Kite725/doom-engine-windows",
+        "description": "Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 660,
-          "forks": 0
+          "totalStars": 1249,
+          "forks": 1
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357084789?v=4"
+          "https://avatars.githubusercontent.com/u/362337738?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Ivory-73/cyberpunk-2077-modding-framework",
+        "description": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1236,
+          "forks": 1
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/357420865?v=4"
         ],
         "tags": [
           "#C++"
@@ -760,19 +762,19 @@
       },
       {
         "rank": 8,
-        "name": "owl663/minecraft-overlay-x64",
-        "description": "Minecraft — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v1.3.2).",
+        "name": "wispbyte-28/mesh-network-vpn-windows",
+        "description": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 571,
-          "forks": 0
+          "totalStars": 1227,
+          "forks": 1
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357237727?v=4"
+          "https://avatars.githubusercontent.com/u/360258819?v=4"
         ],
         "tags": [
           "#C++"
@@ -780,19 +782,19 @@
       },
       {
         "rank": 9,
-        "name": "Travis4951/overwatch-cheat",
-        "description": "Overwatch Cheat & Overwatch 2 Cheat — External DirectX 11/12 ESP overlay, radar helper, and FOV config for Windows 10/11 x64.",
+        "name": "peak21/openttd-transport-tycoon-simulation",
+        "description": "Free open-source transport tycoon and business simulation game for Windows with trains, road vehicles, ships and aircraft.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 411,
-          "forks": 0
+          "totalStars": 1220,
+          "forks": 1
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357072005?v=4"
+          "https://avatars.githubusercontent.com/u/358322425?v=4"
         ],
         "tags": [
           "#C++"
@@ -800,19 +802,19 @@
       },
       {
         "rank": 10,
-        "name": "billyprice811/honkai-star-rail-overlay-x64",
-        "description": "Honkai Star Rail — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v1.7.7).",
+        "name": "quartzdev-13/universal-rgb-controller",
+        "description": "Free open-source RGB controller for Windows. Manage PC lighting, RGB devices, colors, effects and profiles in one app.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 370,
-          "forks": 0
+          "totalStars": 1218,
+          "forks": 1
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357230135?v=4"
+          "https://avatars.githubusercontent.com/u/357364120?v=4"
         ],
         "tags": [
           "#C++"
