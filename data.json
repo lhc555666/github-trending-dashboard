@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/02 19:59:00",
+  "lastUpdate": "2026/12/02 20:56:19",
   "charts": {
     "languageDistribution": {
       "Rust": 6,
@@ -22,8 +22,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5457,
-          "forks": 713
+          "totalStars": 5509,
+          "forks": 716
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/155425657?v=4"
@@ -42,8 +42,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4017,
-          "forks": 389
+          "totalStars": 4031,
+          "forks": 391
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/61893883?v=4"
@@ -62,7 +62,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3220,
+          "totalStars": 3231,
           "forks": 483
         },
         "contributors": [
@@ -102,7 +102,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1751,
+          "totalStars": 1753,
           "forks": 160
         },
         "contributors": [
@@ -122,8 +122,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1736,
-          "forks": 34
+          "totalStars": 1743,
+          "forks": 35
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/98527099?v=4"
@@ -142,8 +142,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1470,
-          "forks": 323
+          "totalStars": 1480,
+          "forks": 329
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/24996359?v=4"
@@ -162,7 +162,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1272,
+          "totalStars": 1275,
           "forks": 524
         },
         "contributors": [
@@ -202,7 +202,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1110,
+          "totalStars": 1113,
           "forks": 110
         },
         "contributors": [
@@ -224,8 +224,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4017,
-          "forks": 389
+          "totalStars": 4031,
+          "forks": 391
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/61893883?v=4"
@@ -265,7 +265,7 @@
         "stats": {
           "todayStars": "-",
           "totalStars": 653,
-          "forks": 12
+          "forks": 11
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/357019859?v=4"
@@ -324,7 +324,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 618,
+          "totalStars": 622,
           "forks": 63
         },
         "contributors": [
@@ -405,7 +405,7 @@
         "stats": {
           "todayStars": "-",
           "totalStars": 485,
-          "forks": 14
+          "forks": 13
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/357072482?v=4"
@@ -415,7 +415,409 @@
         ]
       }
     ],
-    "JavaScript": [],
-    "C++": []
+    "JavaScript": [
+      {
+        "rank": 1,
+        "name": "Fanch-hui/agy-lab",
+        "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 597,
+          "forks": 41
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/261723985?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "mocasus/unprompted",
+        "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 523,
+          "forks": 6
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/137678581?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "guanmo-ai/ui-moments",
+        "description": "A hands-on gallery of interactive UI and motion",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 419,
+          "forks": 48
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/316967716?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "lumtekvn/lumreels",
+        "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 341,
+          "forks": 139
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/129154525?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "matheusmongarde/zapflow",
+        "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 221,
+          "forks": 65
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/215304812?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Amanshakya-code/BitsLogicReelAutomation",
+        "description": "暂无描述",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 217,
+          "forks": 70
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/64690177?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "EnesKeremAYDIN/SeniorMode",
+        "description": "Real-world engineering knowledge for AI coding agents.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 215,
+          "forks": 1
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/46195766?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "shizaishiwo323/scroll-remote",
+        "description": "Scroll-driven web presentation with a phone remote: the projector shows only the 16:9 stage and follows in real time; expiring screen links. Cloudflare Workers + Durable Objects + three.js. 手机遥控的滚动式演示",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 183,
+          "forks": 9
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/248352519?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "threeaus/chinaciv",
+        "description": "文明中国：用真实公开数据把中国画成《文明》风格的策略地图（fork 自 Karpathy 的 usaciv）",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 148,
+          "forks": 25
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/6975667?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "finktheartist/aura-clash-ui",
+        "description": "Twelve web controls with real-time anime fighting-game effects. Drop-in custom elements, WebGL2, no dependencies.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 133,
+          "forks": 17
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/120680146?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      }
+    ],
+    "C++": [
+      {
+        "rank": 1,
+        "name": "mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 608,
+          "forks": 45
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/100222176?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "owl663/minecraft-overlay-x64",
+        "description": "Minecraft Cheat, Minecraft Ghost Client Vape V4 Doomsday Hacked Client, Minecraft Cheat, Minecraft Cheats, Minecraft Hack, Minecraft Trainer, Minecraft Mod Menu, Minecraft ESP Aimbot Wallhack Overlay, Minecraft Overlay",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 438,
+          "forks": 10
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/357237727?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "3kh0/portal-2",
+        "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 367,
+          "forks": 151
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/58097612?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "gminustwo/mgs-snakes",
+        "description": "Metal Gear Solid: The Twin Snakes (GameCube) as a native PC port, by static recompilation. Bring your own discs.",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 317,
+          "forks": 10
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/347583672?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "billyprice811/honkai-star-rail-overlay-x64",
+        "description": "Honkai: Star Rail, HSR Cheat, HSR Hack Auto Farm Trainer, Honkai Star Rail Cheat, Honkai Star Rail Cheats, Honkai Star Rail Hack, Honkai Star Rail Trainer, Honkai Star Rail Mod Menu, Honkai Star Rail ESP Aimbot Wallhack Overlay, Honkai Star Rail Overlay",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 292,
+          "forks": 10
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/357230135?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Travis4951/overwatch-cheat",
+        "description": "Overwatch 2 Cheat, Overwatch Cheat, OW2 Cheat Aimbot ESP, Overwatch Cheat, Overwatch Cheats, Overwatch Hack, Overwatch Trainer, Overwatch Mod Menu, Overwatch ESP Aimbot Wallhack Overlay, Overwatch Cheat",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 290,
+          "forks": 79
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/357072005?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Henglie/Evihcra",
+        "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 275,
+          "forks": 15
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/90338155?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "plug-reef/CS2-Cheat",
+        "description": "CS2 Cheat, CS2 Cheats, CS2 Hack, CS2 ESP, CS2 Aimbot, Counter-Strike 2 Cheat External Overlay Wallhack",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 272,
+          "forks": 67
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/357083286?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "ammar4252/skyrim-special-edition-trainer",
+        "description": "The Elder Scrolls V: Skyrim Special Cheat, The Elder Scrolls V: Skyrim Special Cheats, The Elder Scrolls V: Skyrim Special Hack, The Elder Scrolls V: Skyrim Special Trainer, The Elder Scrolls V: Skyrim Special Mod Menu, The Elder Scrolls V: Skyrim Special ESP Aimbot Wallhack Overlay, Skyrim Special Trainer",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 262,
+          "forks": 17
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/357665236?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "dijkstra-bracket/Rust-Cheat",
+        "description": "Rust Cheat, Rust Cheats, Rust Hack, Rust ESP Aimbot Recoil Script, Rust External Cheat Overlay",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 260,
+          "forks": 53
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/357455658?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      }
+    ]
   }
 }
