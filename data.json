@@ -1,12 +1,14 @@
 {
-  "lastUpdate": "2026/12/02 20:56:19",
+  "lastUpdate": "2026/12/03 23:39:19",
   "charts": {
     "languageDistribution": {
-      "Rust": 6,
-      "Python": 1,
+      "Rust": 4,
+      "C++": 1,
       "Go": 1,
       "TypeScript": 1,
-      "GLSL": 1
+      "GLSL": 1,
+      "C": 1,
+      "HTML": 1
     },
     "starGrowth": {}
   },
@@ -22,8 +24,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5509,
-          "forks": 716
+          "totalStars": 6301,
+          "forks": 818
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/155425657?v=4"
@@ -34,66 +36,46 @@
       },
       {
         "rank": 2,
-        "name": "gary23w/f-ck_data_brokers",
-        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "name": "wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
         "language": {
-          "name": "Python",
-          "color": "text-blue-500"
+          "name": "Rust",
+          "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4031,
-          "forks": 391
+          "totalStars": 4950,
+          "forks": 392
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/61893883?v=4"
+          "https://avatars.githubusercontent.com/u/263823322?v=4"
         ],
         "tags": [
-          "#Python"
+          "#Rust"
         ]
       },
       {
         "rank": 3,
-        "name": "readmet3xt-lab/foxhound",
-        "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+        "name": "mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
         "language": {
-          "name": "Rust",
-          "color": "text-gray-500"
+          "name": "C++",
+          "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3231,
-          "forks": 483
+          "totalStars": 2160,
+          "forks": 138
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/238408149?v=4"
+          "https://avatars.githubusercontent.com/u/100222176?v=4"
         ],
         "tags": [
-          "#Rust"
+          "#C++"
         ]
       },
       {
         "rank": 4,
-        "name": "sol1560/Captae",
-        "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-        "language": {
-          "name": "Rust",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1767,
-          "forks": 224
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/128750819?v=4"
-        ],
-        "tags": [
-          "#Rust"
-        ]
-      },
-      {
-        "rank": 5,
         "name": "Nwflower/Reims-Go",
         "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
         "language": {
@@ -102,8 +84,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1753,
-          "forks": 160
+          "totalStars": 2015,
+          "forks": 182
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/105714958?v=4"
@@ -113,27 +95,7 @@
         ]
       },
       {
-        "rank": 6,
-        "name": "beautifulrem/tdl-next",
-        "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-        "language": {
-          "name": "Rust",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1743,
-          "forks": 35
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/98527099?v=4"
-        ],
-        "tags": [
-          "#Rust"
-        ]
-      },
-      {
-        "rank": 7,
+        "rank": 5,
         "name": "lobomfz/VIctory-xmem",
         "description": "暂无描述",
         "language": {
@@ -142,8 +104,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1480,
-          "forks": 329
+          "totalStars": 1850,
+          "forks": 422
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/24996359?v=4"
@@ -153,27 +115,7 @@
         ]
       },
       {
-        "rank": 8,
-        "name": "DoubleGhosty/cool_fox",
-        "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
-        "language": {
-          "name": "Rust",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1275,
-          "forks": 524
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/57076195?v=4"
-        ],
-        "tags": [
-          "#Rust"
-        ]
-      },
-      {
-        "rank": 9,
+        "rank": 6,
         "name": "Wangdev0/ebti",
         "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
         "language": {
@@ -182,7 +124,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1161,
+          "totalStars": 1160,
           "forks": 132
         },
         "contributors": [
@@ -193,7 +135,7 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 7,
         "name": "gokayfem/glsl-studies",
         "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
         "language": {
@@ -202,8 +144,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1113,
-          "forks": 110
+          "totalStars": 1154,
+          "forks": 114
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/88277926?v=4"
@@ -211,31 +153,71 @@
         "tags": [
           "#GLSL"
         ]
+      },
+      {
+        "rank": 8,
+        "name": "ZiZc3/VI-Patch",
+        "description": "VI patches for PS5",
+        "language": {
+          "name": "C",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1152,
+          "forks": 43
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/60833584?v=4"
+        ],
+        "tags": [
+          "#C"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "eikkapine/jaxe",
+        "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+        "language": {
+          "name": "Rust",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1101,
+          "forks": 159
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/76841562?v=4"
+        ],
+        "tags": [
+          "#Rust"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "paipiange/uncensored-nsfw-ai-zh",
+        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "language": {
+          "name": "HTML",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1079,
+          "forks": 224
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/133310917?v=4"
+        ],
+        "tags": [
+          "#HTML"
+        ]
       }
     ],
     "Python": [
       {
         "rank": 1,
-        "name": "gary23w/f-ck_data_brokers",
-        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 4031,
-          "forks": 391
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/61893883?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 2,
         "name": "wespreadjam/openaeo",
         "description": "暂无描述",
         "language": {
@@ -244,8 +226,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 757,
-          "forks": 81
+          "totalStars": 816,
+          "forks": 85
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/227276087?v=4"
@@ -255,67 +237,7 @@
         ]
       },
       {
-        "rank": 3,
-        "name": "stonemillkeystone33/nsp-box-emulator-x64",
-        "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 653,
-          "forks": 11
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/357019859?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 4,
-        "name": "oatraven/pro-tools-audio-x64",
-        "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 647,
-          "forks": 17
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/357053326?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 5,
-        "name": "Robbyant/lingbot-map-v2",
-        "description": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 637,
-          "forks": 25
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/212647524?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 6,
+        "rank": 2,
         "name": "Root0ne/gguf-radar",
         "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
         "language": {
@@ -324,8 +246,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 622,
-          "forks": 63
+          "totalStars": 649,
+          "forks": 67
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/53902319?v=4"
@@ -335,7 +257,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 3,
         "name": "forguse/ref-to-pptx-skill",
         "description": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
         "language": {
@@ -344,8 +266,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 537,
-          "forks": 69
+          "totalStars": 548,
+          "forks": 72
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/209728771?v=4"
@@ -355,20 +277,100 @@
         ]
       },
       {
-        "rank": 8,
-        "name": "statorwander4815/reaper-daw",
-        "description": "Reaper Daw, Reaper Daw Windows, Reaper Daw, Reaper",
+        "rank": 4,
+        "name": "NebuSec/ArtexPot",
+        "description": "Honeypots that hack the hacking agent back",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 519,
-          "forks": 12
+          "totalStars": 530,
+          "forks": 203
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357079465?v=4"
+          "https://avatars.githubusercontent.com/u/263135446?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "LumineResearch/Lumine2",
+        "description": "暂无描述",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 522,
+          "forks": 55
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/363091470?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "luka0x12/Lyra",
+        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 507,
+          "forks": 55
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/218414541?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Arekejoker/sprite-turntable",
+        "description": "从一张定妆图制作可拖动旋转的 360° 角色转台，包含 72 帧透明素材、制作流程和离线展示页。",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 358,
+          "forks": 49
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/131444687?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "B-LIPSTICK/redeem-console",
+        "description": "暂无描述",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 278,
+          "forks": 121
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/100164177?v=4"
         ],
         "tags": [
           "#Python"
@@ -376,19 +378,19 @@
       },
       {
         "rank": 9,
-        "name": "Graysons504/liveportrait-webui",
-        "description": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
+        "name": "xuliang2024/wechat-notify-agent",
+        "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 486,
-          "forks": 13
+          "totalStars": 258,
+          "forks": 37
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357552649?v=4"
+          "https://avatars.githubusercontent.com/u/3852922?v=4"
         ],
         "tags": [
           "#Python"
@@ -396,19 +398,19 @@
       },
       {
         "rank": 10,
-        "name": "uplandmiller/claude-code-cli-studio-x64",
-        "description": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli",
+        "name": "KeyStormFluctuate/PClabs",
+        "description": "暂无描述",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 485,
-          "forks": 13
+          "totalStars": 251,
+          "forks": 0
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357072482?v=4"
+          "https://avatars.githubusercontent.com/u/351313329?v=4"
         ],
         "tags": [
           "#Python"
@@ -418,26 +420,6 @@
     "JavaScript": [
       {
         "rank": 1,
-        "name": "Fanch-hui/agy-lab",
-        "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 597,
-          "forks": 41
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/261723985?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 2,
         "name": "mocasus/unprompted",
         "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
         "language": {
@@ -446,8 +428,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 523,
-          "forks": 6
+          "totalStars": 592,
+          "forks": 15
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/137678581?v=4"
@@ -457,27 +439,7 @@
         ]
       },
       {
-        "rank": 3,
-        "name": "guanmo-ai/ui-moments",
-        "description": "A hands-on gallery of interactive UI and motion",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 419,
-          "forks": 48
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/316967716?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 4,
+        "rank": 2,
         "name": "lumtekvn/lumreels",
         "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
         "language": {
@@ -486,8 +448,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 341,
-          "forks": 139
+          "totalStars": 474,
+          "forks": 181
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/129154525?v=4"
@@ -497,7 +459,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 3,
         "name": "matheusmongarde/zapflow",
         "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
         "language": {
@@ -506,8 +468,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 221,
-          "forks": 65
+          "totalStars": 316,
+          "forks": 88
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/215304812?v=4"
@@ -517,7 +479,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 4,
         "name": "Amanshakya-code/BitsLogicReelAutomation",
         "description": "暂无描述",
         "language": {
@@ -526,8 +488,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 217,
-          "forks": 70
+          "totalStars": 239,
+          "forks": 77
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/64690177?v=4"
@@ -537,49 +499,9 @@
         ]
       },
       {
-        "rank": 7,
-        "name": "EnesKeremAYDIN/SeniorMode",
-        "description": "Real-world engineering knowledge for AI coding agents.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 215,
-          "forks": 1
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/46195766?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 8,
-        "name": "shizaishiwo323/scroll-remote",
-        "description": "Scroll-driven web presentation with a phone remote: the projector shows only the 16:9 stage and follows in real time; expiring screen links. Cloudflare Workers + Durable Objects + three.js. 手机遥控的滚动式演示",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 183,
-          "forks": 9
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/248352519?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 9,
-        "name": "threeaus/chinaciv",
-        "description": "文明中国：用真实公开数据把中国画成《文明》风格的策略地图（fork 自 Karpathy 的 usaciv）",
+        "rank": 5,
+        "name": "GordenSun/marble-drop-mv",
+        "description": "小球坠落视频通用版：一条命令把一首歌做成小球沿墙弹跳下落的卡点 MV（人声逐字卡点、真实歌词上墙、按歌词配道具和贴纸、首尾无缝循环）。不需要语音识别和图片模型。",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
@@ -587,17 +509,37 @@
         "stats": {
           "todayStars": "-",
           "totalStars": 148,
-          "forks": 25
+          "forks": 34
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/6975667?v=4"
+          "https://avatars.githubusercontent.com/u/3281492?v=4"
         ],
         "tags": [
           "#JavaScript"
         ]
       },
       {
-        "rank": 10,
+        "rank": 6,
+        "name": "gaoz34472-oss/water-floor-model",
+        "description": "Plan water-based underfloor heating room by room. Estimate indoor temperatures, heat loss, loop pressure drop, pipe lengths, and costs, then draw and check your layout offline.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 142,
+          "forks": 0
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/362914866?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 7,
         "name": "finktheartist/aura-clash-ui",
         "description": "Twelve web controls with real-time anime fighting-game effects. Drop-in custom elements, WebGL2, no dependencies.",
         "language": {
@@ -606,11 +548,71 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 133,
-          "forks": 17
+          "totalStars": 137,
+          "forks": 18
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/120680146?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "jasonc00person/claude-copy-style",
+        "description": "Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 127,
+          "forks": 10
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/198273531?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Ercelcan/Comfyui-H3Anim",
+        "description": "ComfyUI custom node for MiniMax H3 animation generation, transparency, and sprite-sheet export.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 116,
+          "forks": 10
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/93153534?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "cdredfox/magpie-hy-translate",
+        "description": "Magpie 腾讯 Hy 翻译插件：匿名直连腾讯混元翻译（Hy 翻译扩展同款接口），无需账号、Cookie 或 API Key。｜Magpie plugin for Tencent Hunyuan (Hy) translation: anonymous direct access to the Hy Translate extension's API, no account, Cookie or API key needed.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 115,
+          "forks": 11
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/315326?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -628,8 +630,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 608,
-          "forks": 45
+          "totalStars": 2160,
+          "forks": 138
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/100222176?v=4"
@@ -640,26 +642,6 @@
       },
       {
         "rank": 2,
-        "name": "owl663/minecraft-overlay-x64",
-        "description": "Minecraft Cheat, Minecraft Ghost Client Vape V4 Doomsday Hacked Client, Minecraft Cheat, Minecraft Cheats, Minecraft Hack, Minecraft Trainer, Minecraft Mod Menu, Minecraft ESP Aimbot Wallhack Overlay, Minecraft Overlay",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 438,
-          "forks": 10
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/357237727?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 3,
         "name": "3kh0/portal-2",
         "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
         "language": {
@@ -668,11 +650,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 367,
-          "forks": 151
+          "totalStars": 457,
+          "forks": 196
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/58097612?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Henglie/Evihcra",
+        "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 351,
+          "forks": 21
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/90338155?v=4"
         ],
         "tags": [
           "#C++"
@@ -688,7 +690,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 317,
+          "totalStars": 326,
           "forks": 10
         },
         "contributors": [
@@ -700,19 +702,19 @@
       },
       {
         "rank": 5,
-        "name": "billyprice811/honkai-star-rail-overlay-x64",
-        "description": "Honkai: Star Rail, HSR Cheat, HSR Hack Auto Farm Trainer, Honkai Star Rail Cheat, Honkai Star Rail Cheats, Honkai Star Rail Hack, Honkai Star Rail Trainer, Honkai Star Rail Mod Menu, Honkai Star Rail ESP Aimbot Wallhack Overlay, Honkai Star Rail Overlay",
+        "name": "imbbbbb/bb-cast",
+        "description": "Local-network APK installer, remote typing & web remote for Android TV / Android TV 局域网推送安装、远程输入与手机遥控",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 292,
-          "forks": 10
+          "totalStars": 285,
+          "forks": 13
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357230135?v=4"
+          "https://avatars.githubusercontent.com/u/69034385?v=4"
         ],
         "tags": [
           "#C++"
@@ -720,19 +722,19 @@
       },
       {
         "rank": 6,
-        "name": "Travis4951/overwatch-cheat",
-        "description": "Overwatch 2 Cheat, Overwatch Cheat, OW2 Cheat Aimbot ESP, Overwatch Cheat, Overwatch Cheats, Overwatch Hack, Overwatch Trainer, Overwatch Mod Menu, Overwatch ESP Aimbot Wallhack Overlay, Overwatch Cheat",
+        "name": "paoloanzn/ane-native",
+        "description": "Inference library for the Apple Neural Engine (ANE).",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 290,
-          "forks": 79
+          "totalStars": 212,
+          "forks": 18
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357072005?v=4"
+          "https://avatars.githubusercontent.com/u/201222836?v=4"
         ],
         "tags": [
           "#C++"
@@ -740,19 +742,19 @@
       },
       {
         "rank": 7,
-        "name": "Henglie/Evihcra",
-        "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+        "name": "yzddmr6/onepluspad-2pro-macos",
+        "description": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 275,
-          "forks": 15
+          "totalStars": 168,
+          "forks": 34
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/90338155?v=4"
+          "https://avatars.githubusercontent.com/u/46088090?v=4"
         ],
         "tags": [
           "#C++"
@@ -760,19 +762,19 @@
       },
       {
         "rank": 8,
-        "name": "plug-reef/CS2-Cheat",
-        "description": "CS2 Cheat, CS2 Cheats, CS2 Hack, CS2 ESP, CS2 Aimbot, Counter-Strike 2 Cheat External Overlay Wallhack",
+        "name": "tsssgoofy/lowtide-vi",
+        "description": "From-scratch C++ layer for running an x64 console game on Windows, replacing its graphics side with PC Direct3D 12. Work in progress, no promises.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 272,
-          "forks": 67
+          "totalStars": 156,
+          "forks": 15
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357083286?v=4"
+          "https://avatars.githubusercontent.com/u/205705172?v=4"
         ],
         "tags": [
           "#C++"
@@ -780,19 +782,19 @@
       },
       {
         "rank": 9,
-        "name": "ammar4252/skyrim-special-edition-trainer",
-        "description": "The Elder Scrolls V: Skyrim Special Cheat, The Elder Scrolls V: Skyrim Special Cheats, The Elder Scrolls V: Skyrim Special Hack, The Elder Scrolls V: Skyrim Special Trainer, The Elder Scrolls V: Skyrim Special Mod Menu, The Elder Scrolls V: Skyrim Special ESP Aimbot Wallhack Overlay, Skyrim Special Trainer",
+        "name": "Chanyouhi/OpenWsa",
+        "description": "OpenWsa — Open-Source Android 15 Subsystem for Windows | 面向 Windows 的开源 Android 15 子系统",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 262,
-          "forks": 17
+          "totalStars": 152,
+          "forks": 11
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357665236?v=4"
+          "https://avatars.githubusercontent.com/u/217038210?v=4"
         ],
         "tags": [
           "#C++"
@@ -800,19 +802,19 @@
       },
       {
         "rank": 10,
-        "name": "dijkstra-bracket/Rust-Cheat",
-        "description": "Rust Cheat, Rust Cheats, Rust Hack, Rust ESP Aimbot Recoil Script, Rust External Cheat Overlay",
+        "name": "sfumato-ai/tela",
+        "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5 (v0.4.0)",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 260,
-          "forks": 53
+          "totalStars": 137,
+          "forks": 15
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357455658?v=4"
+          "https://avatars.githubusercontent.com/u/357903575?v=4"
         ],
         "tags": [
           "#C++"
