@@ -1,14 +1,14 @@
 {
-  "lastUpdate": "2026/12/04 00:35:14",
+  "lastUpdate": "2026/12/04 12:52:44",
   "charts": {
     "languageDistribution": {
       "Rust": 2,
       "C++": 1,
       "Go": 2,
-      "TypeScript": 2,
       "HTML": 1,
-      "C": 1,
-      "Python": 1
+      "TypeScript": 1,
+      "Python": 2,
+      "C": 1
     },
     "starGrowth": {}
   },
@@ -24,8 +24,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5061,
-          "forks": 403
+          "totalStars": 6704,
+          "forks": 543
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263823322?v=4"
@@ -44,8 +44,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2190,
-          "forks": 139
+          "totalStars": 2797,
+          "forks": 175
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/100222176?v=4"
@@ -64,8 +64,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2022,
-          "forks": 184
+          "totalStars": 2195,
+          "forks": 195
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/105714958?v=4"
@@ -84,8 +84,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1860,
-          "forks": 424
+          "totalStars": 1983,
+          "forks": 444
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/24996359?v=4"
@@ -96,6 +96,26 @@
       },
       {
         "rank": 5,
+        "name": "paipiange/uncensored-nsfw-ai-zh",
+        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "language": {
+          "name": "HTML",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1177,
+          "forks": 244
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/133310917?v=4"
+        ],
+        "tags": [
+          "#HTML"
+        ]
+      },
+      {
+        "rank": 6,
         "name": "Wangdev0/ebti",
         "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
         "language": {
@@ -104,7 +124,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1160,
+          "totalStars": 1159,
           "forks": 132
         },
         "contributors": [
@@ -115,27 +135,27 @@
         ]
       },
       {
-        "rank": 6,
-        "name": "paipiange/uncensored-nsfw-ai-zh",
-        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "rank": 7,
+        "name": "luka0x12/Lyra",
+        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
         "language": {
-          "name": "HTML",
-          "color": "text-gray-500"
+          "name": "Python",
+          "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1085,
-          "forks": 224
+          "totalStars": 1105,
+          "forks": 113
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/133310917?v=4"
+          "https://avatars.githubusercontent.com/u/218414541?v=4"
         ],
         "tags": [
-          "#HTML"
+          "#Python"
         ]
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "EchoStretch/kstuff-ng",
         "description": "暂无描述",
         "language": {
@@ -144,8 +164,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1048,
-          "forks": 41
+          "totalStars": 1081,
+          "forks": 42
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/98502641?v=4"
@@ -155,47 +175,7 @@
         ]
       },
       {
-        "rank": 8,
-        "name": "antfu/img-auto-parallax",
-        "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-        "language": {
-          "name": "TypeScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 835,
-          "forks": 30
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/11247099?v=4"
-        ],
-        "tags": [
-          "#TypeScript"
-        ]
-      },
-      {
         "rank": 9,
-        "name": "wespreadjam/openaeo",
-        "description": "暂无描述",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 817,
-          "forks": 85
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/227276087?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 10,
         "name": "Futureppo/fuck_baidunetdisk",
         "description": "去你妈的限速，百度网盘不限速下载！",
         "language": {
@@ -204,8 +184,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 784,
-          "forks": 234
+          "totalStars": 896,
+          "forks": 256
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/180109455?v=4"
@@ -213,11 +193,9 @@
         "tags": [
           "#Go"
         ]
-      }
-    ],
-    "Python": [
+      },
       {
-        "rank": 1,
+        "rank": 10,
         "name": "wespreadjam/openaeo",
         "description": "暂无描述",
         "language": {
@@ -226,8 +204,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 817,
-          "forks": 85
+          "totalStars": 887,
+          "forks": 96
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/227276087?v=4"
@@ -235,9 +213,11 @@
         "tags": [
           "#Python"
         ]
-      },
+      }
+    ],
+    "Python": [
       {
-        "rank": 2,
+        "rank": 1,
         "name": "luka0x12/Lyra",
         "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
         "language": {
@@ -246,11 +226,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 557,
-          "forks": 60
+          "totalStars": 1105,
+          "forks": 113
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/218414541?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "wespreadjam/openaeo",
+        "description": "暂无描述",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 887,
+          "forks": 96
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/227276087?v=4"
         ],
         "tags": [
           "#Python"
@@ -266,8 +266,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 548,
-          "forks": 204
+          "totalStars": 710,
+          "forks": 227
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263135446?v=4"
@@ -278,19 +278,19 @@
       },
       {
         "rank": 4,
-        "name": "forguse/ref-to-pptx-skill",
-        "description": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+        "name": "RX-003/g1-multiline-research",
+        "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 548,
-          "forks": 72
+          "totalStars": 632,
+          "forks": 333
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/209728771?v=4"
+          "https://avatars.githubusercontent.com/u/81676535?v=4"
         ],
         "tags": [
           "#Python"
@@ -306,8 +306,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 522,
-          "forks": 55
+          "totalStars": 585,
+          "forks": 63
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/363091470?v=4"
@@ -318,19 +318,19 @@
       },
       {
         "rank": 6,
-        "name": "B-LIPSTICK/redeem-console",
-        "description": "暂无描述",
+        "name": "forguse/ref-to-pptx-skill",
+        "description": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 278,
-          "forks": 121
+          "totalStars": 555,
+          "forks": 74
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/100164177?v=4"
+          "https://avatars.githubusercontent.com/u/209728771?v=4"
         ],
         "tags": [
           "#Python"
@@ -338,19 +338,19 @@
       },
       {
         "rank": 7,
-        "name": "KeyStormFluctuate/PClabs",
-        "description": "暂无描述",
+        "name": "seeARMS/keystone",
+        "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 270,
-          "forks": 0
+          "totalStars": 369,
+          "forks": 55
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/351313329?v=4"
+          "https://avatars.githubusercontent.com/u/3957773?v=4"
         ],
         "tags": [
           "#Python"
@@ -358,6 +358,26 @@
       },
       {
         "rank": 8,
+        "name": "sarvarbekabdupattoyev/dictator-win",
+        "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 363,
+          "forks": 2
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/64975577?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 9,
         "name": "xuliang2024/wechat-notify-agent",
         "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
         "language": {
@@ -366,8 +386,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 258,
-          "forks": 37
+          "totalStars": 312,
+          "forks": 40
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/3852922?v=4"
@@ -377,40 +397,20 @@
         ]
       },
       {
-        "rank": 9,
-        "name": "andylizf/open-daytona",
-        "description": "Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 241,
-          "forks": 13
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/28052536?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
         "rank": 10,
-        "name": "suki052/unspoken-heart",
-        "description": "A lightweight emotion and desire state engine for conversational AI agents.",
+        "name": "B-LIPSTICK/redeem-console",
+        "description": "暂无描述",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 216,
-          "forks": 26
+          "totalStars": 281,
+          "forks": 121
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/253888939?v=4"
+          "https://avatars.githubusercontent.com/u/100164177?v=4"
         ],
         "tags": [
           "#Python"
@@ -428,8 +428,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 597,
-          "forks": 15
+          "totalStars": 630,
+          "forks": 18
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/137678581?v=4"
@@ -448,8 +448,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 317,
-          "forks": 89
+          "totalStars": 336,
+          "forks": 94
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/215304812?v=4"
@@ -468,7 +468,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 239,
+          "totalStars": 247,
           "forks": 77
         },
         "contributors": [
@@ -488,8 +488,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 148,
-          "forks": 34
+          "totalStars": 162,
+          "forks": 36
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/3281492?v=4"
@@ -508,7 +508,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 143,
+          "totalStars": 149,
           "forks": 0
         },
         "contributors": [
@@ -520,6 +520,46 @@
       },
       {
         "rank": 6,
+        "name": "huladabang/luci-theme-maofan",
+        "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 140,
+          "forks": 15
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/47854242?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "xikhar/pixelcore",
+        "description": "An Agent Skill for making pixel art games and animations",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 139,
+          "forks": 9
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/215908419?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 8,
         "name": "finktheartist/aura-clash-ui",
         "description": "Twelve web controls with real-time anime fighting-game effects. Drop-in custom elements, WebGL2, no dependencies.",
         "language": {
@@ -539,7 +579,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 9,
         "name": "cdredfox/magpie-hy-translate",
         "description": "Magpie 腾讯 Hy 翻译插件：匿名直连腾讯混元翻译（Hy 翻译扩展同款接口），无需账号、Cookie 或 API Key。｜Magpie plugin for Tencent Hunyuan (Hy) translation: anonymous direct access to the Hy Translate extension's API, no account, Cookie or API key needed.",
         "language": {
@@ -548,7 +588,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 116,
+          "totalStars": 120,
           "forks": 11
         },
         "contributors": [
@@ -559,7 +599,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 10,
         "name": "Ercelcan/Comfyui-H3Anim",
         "description": "ComfyUI custom node for MiniMax H3 animation generation, transparency, and sprite-sheet export.",
         "language": {
@@ -568,51 +608,11 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 116,
-          "forks": 10
+          "totalStars": 118,
+          "forks": 11
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/93153534?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 9,
-        "name": "huladabang/luci-theme-maofan",
-        "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 114,
-          "forks": 13
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/47854242?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 10,
-        "name": "DitchProviderSnap/adbelabs",
-        "description": "暂无描述",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 103,
-          "forks": 0
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/351312813?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -630,8 +630,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2190,
-          "forks": 139
+          "totalStars": 2797,
+          "forks": 175
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/100222176?v=4"
@@ -642,26 +642,6 @@
       },
       {
         "rank": 2,
-        "name": "3kh0/portal-2",
-        "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 459,
-          "forks": 197
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/58097612?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 3,
         "name": "Henglie/Evihcra",
         "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
         "language": {
@@ -670,11 +650,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 354,
-          "forks": 22
+          "totalStars": 489,
+          "forks": 33
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/90338155?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "3kh0/portal-2",
+        "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 468,
+          "forks": 204
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/58097612?v=4"
         ],
         "tags": [
           "#C++"
@@ -690,7 +690,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 328,
+          "totalStars": 332,
           "forks": 10
         },
         "contributors": [
@@ -710,8 +710,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 287,
-          "forks": 13
+          "totalStars": 312,
+          "forks": 14
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/69034385?v=4"
@@ -722,6 +722,26 @@
       },
       {
         "rank": 6,
+        "name": "sfumato-ai/tela",
+        "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5 (v0.4.1)",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 234,
+          "forks": 22
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/357903575?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 7,
         "name": "paoloanzn/ane-native",
         "description": "Inference library for the Apple Neural Engine (ANE).",
         "language": {
@@ -730,7 +750,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 212,
+          "totalStars": 215,
           "forks": 18
         },
         "contributors": [
@@ -741,7 +761,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "yzddmr6/onepluspad-2pro-macos",
         "description": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
         "language": {
@@ -750,31 +770,11 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 168,
-          "forks": 34
+          "totalStars": 194,
+          "forks": 37
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/46088090?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 8,
-        "name": "tsssgoofy/lowtide-vi",
-        "description": "From-scratch C++ layer for running an x64 console game on Windows, replacing its graphics side with PC Direct3D 12. Work in progress, no promises.",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 156,
-          "forks": 15
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/205705172?v=4"
         ],
         "tags": [
           "#C++"
@@ -790,8 +790,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 153,
-          "forks": 11
+          "totalStars": 161,
+          "forks": 12
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/217038210?v=4"
@@ -802,19 +802,19 @@
       },
       {
         "rank": 10,
-        "name": "sfumato-ai/tela",
-        "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5 (v0.4.1)",
+        "name": "tsssgoofy/lowtide-vi",
+        "description": "From-scratch C++ layer for running an x64 console game on Windows, replacing its graphics side with PC Direct3D 12. Work in progress, no promises.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 137,
+          "totalStars": 156,
           "forks": 15
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/357903575?v=4"
+          "https://avatars.githubusercontent.com/u/205705172?v=4"
         ],
         "tags": [
           "#C++"
