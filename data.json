@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/06 05:43:33",
+  "lastUpdate": "2026/12/06 06:45:42",
   "charts": {
     "languageDistribution": {
       "Rust": 2,
@@ -24,8 +24,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 10148,
-          "forks": 806
+          "totalStars": 10232,
+          "forks": 809
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263823322?v=4"
@@ -44,8 +44,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3850,
-          "forks": 240
+          "totalStars": 3877,
+          "forks": 245
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/100222176?v=4"
@@ -64,8 +64,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2892,
-          "forks": 501
+          "totalStars": 3045,
+          "forks": 528
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/91866336?v=4"
@@ -84,8 +84,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1906,
-          "forks": 98
+          "totalStars": 1950,
+          "forks": 104
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/14957082?v=4"
@@ -104,7 +104,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1653,
+          "totalStars": 1658,
           "forks": 185
         },
         "contributors": [
@@ -124,7 +124,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1267,
+          "totalStars": 1271,
           "forks": 261
         },
         "contributors": [
@@ -136,26 +136,6 @@
       },
       {
         "rank": 7,
-        "name": "Futureppo/fuck_baidunetdisk",
-        "description": "去你妈的限速，百度网盘不限速下载！",
-        "language": {
-          "name": "Go",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1187,
-          "forks": 310
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/180109455?v=4"
-        ],
-        "tags": [
-          "#Go"
-        ]
-      },
-      {
-        "rank": 8,
         "name": "rinbayconra1977/mit-institute-free-ai-api",
         "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
         "language": {
@@ -164,7 +144,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1184,
+          "totalStars": 1222,
           "forks": 26
         },
         "contributors": [
@@ -175,27 +155,7 @@
         ]
       },
       {
-        "rank": 9,
-        "name": "EchoStretch/kstuff-ng",
-        "description": "暂无描述",
-        "language": {
-          "name": "C",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1180,
-          "forks": 44
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/98502641?v=4"
-        ],
-        "tags": [
-          "#C"
-        ]
-      },
-      {
-        "rank": 10,
+        "rank": 8,
         "name": "okimesem1983/blender-ai-mcp-addon",
         "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
         "language": {
@@ -204,7 +164,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1171,
+          "totalStars": 1205,
           "forks": 3
         },
         "contributors": [
@@ -212,6 +172,46 @@
         ],
         "tags": [
           "#Trending"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Futureppo/fuck_baidunetdisk",
+        "description": "去你妈的限速，百度网盘不限速下载！",
+        "language": {
+          "name": "Go",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1195,
+          "forks": 315
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/180109455?v=4"
+        ],
+        "tags": [
+          "#Go"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "EchoStretch/kstuff-ng",
+        "description": "暂无描述",
+        "language": {
+          "name": "C",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1182,
+          "forks": 44
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/98502641?v=4"
+        ],
+        "tags": [
+          "#C"
         ]
       }
     ],
@@ -226,7 +226,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1653,
+          "totalStars": 1658,
           "forks": 185
         },
         "contributors": [
@@ -246,7 +246,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1115,
+          "totalStars": 1118,
           "forks": 125
         },
         "contributors": [
@@ -266,8 +266,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 910,
-          "forks": 263
+          "totalStars": 915,
+          "forks": 264
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263135446?v=4"
@@ -286,8 +286,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 865,
-          "forks": 406
+          "totalStars": 870,
+          "forks": 409
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/81676535?v=4"
@@ -326,7 +326,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 667,
+          "totalStars": 669,
           "forks": 71
         },
         "contributors": [
@@ -366,7 +366,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 455,
+          "totalStars": 456,
           "forks": 354
         },
         "contributors": [
@@ -386,7 +386,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 427,
+          "totalStars": 428,
           "forks": 36
         },
         "contributors": [
@@ -428,8 +428,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 458,
-          "forks": 45
+          "totalStars": 461,
+          "forks": 46
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/47854242?v=4"
@@ -448,8 +448,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 439,
-          "forks": 42
+          "totalStars": 455,
+          "forks": 43
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/215908419?v=4"
@@ -469,7 +469,7 @@
         "stats": {
           "todayStars": "-",
           "totalStars": 389,
-          "forks": 110
+          "forks": 111
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/215304812?v=4"
@@ -508,7 +508,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 180,
+          "totalStars": 181,
           "forks": 0
         },
         "contributors": [
@@ -568,7 +568,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 133,
+          "totalStars": 135,
           "forks": 16
         },
         "contributors": [
@@ -588,8 +588,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 124,
-          "forks": 43
+          "totalStars": 125,
+          "forks": 44
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/108618469?v=4"
@@ -608,7 +608,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 121,
+          "totalStars": 123,
           "forks": 27
         },
         "contributors": [
@@ -630,8 +630,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3850,
-          "forks": 240
+          "totalStars": 3877,
+          "forks": 245
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/100222176?v=4"
@@ -650,7 +650,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 634,
+          "totalStars": 636,
           "forks": 291
         },
         "contributors": [
@@ -670,8 +670,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 342,
-          "forks": 16
+          "totalStars": 343,
+          "forks": 17
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/69034385?v=4"
@@ -690,8 +690,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 258,
-          "forks": 63
+          "totalStars": 266,
+          "forks": 65
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/361463358?v=4"
@@ -710,7 +710,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 228,
+          "totalStars": 229,
           "forks": 19
         },
         "contributors": [
@@ -722,6 +722,26 @@
       },
       {
         "rank": 6,
+        "name": "pgarba/kraftwerk",
+        "description": "An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX, JavaScript).",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 156,
+          "forks": 8
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/9589343?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 7,
         "name": "tsssgoofy/lowtide-vi",
         "description": "From-scratch C++ layer for running an x64 console game on Windows, replacing its graphics side with PC Direct3D 12. Work in progress, no promises.",
         "language": {
@@ -735,26 +755,6 @@
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/205705172?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 7,
-        "name": "pgarba/kraftwerk",
-        "description": "An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX, JavaScript).",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 150,
-          "forks": 8
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/9589343?v=4"
         ],
         "tags": [
           "#C++"
@@ -790,7 +790,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 84,
+          "totalStars": 87,
           "forks": 12
         },
         "contributors": [
