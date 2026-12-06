@@ -1,14 +1,14 @@
 {
-  "lastUpdate": "2026/12/05 06:56:16",
+  "lastUpdate": "2026/12/06 05:43:33",
   "charts": {
     "languageDistribution": {
-      "Rust": 1,
+      "Rust": 2,
       "C++": 1,
-      "Python": 2,
+      "HLSL": 1,
+      "Python": 1,
       "HTML": 1,
-      "TypeScript": 2,
-      "C": 1,
-      "Go": 1
+      "Go": 1,
+      "C": 1
     },
     "starGrowth": {}
   },
@@ -24,8 +24,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 8150,
-          "forks": 662
+          "totalStars": 10148,
+          "forks": 806
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263823322?v=4"
@@ -44,8 +44,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3360,
-          "forks": 209
+          "totalStars": 3850,
+          "forks": 240
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/100222176?v=4"
@@ -56,6 +56,46 @@
       },
       {
         "rank": 3,
+        "name": "gamingwithhomie/larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "language": {
+          "name": "HLSL",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 2892,
+          "forks": 501
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/91866336?v=4"
+        ],
+        "tags": [
+          "#HLSL"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "openai/mcpfs",
+        "description": "MCP Filesystem Tools",
+        "language": {
+          "name": "Rust",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1906,
+          "forks": 98
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/14957082?v=4"
+        ],
+        "tags": [
+          "#Rust"
+        ]
+      },
+      {
+        "rank": 5,
         "name": "luka0x12/Lyra",
         "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
         "language": {
@@ -64,8 +104,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1481,
-          "forks": 155
+          "totalStars": 1653,
+          "forks": 185
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/218414541?v=4"
@@ -75,7 +115,7 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 6,
         "name": "paipiange/uncensored-nsfw-ai-zh",
         "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
         "language": {
@@ -84,54 +124,14 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1228,
-          "forks": 251
+          "totalStars": 1267,
+          "forks": 261
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/133310917?v=4"
         ],
         "tags": [
           "#HTML"
-        ]
-      },
-      {
-        "rank": 5,
-        "name": "Wangdev0/ebti",
-        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-        "language": {
-          "name": "TypeScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1161,
-          "forks": 132
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/289119674?v=4"
-        ],
-        "tags": [
-          "#TypeScript"
-        ]
-      },
-      {
-        "rank": 6,
-        "name": "EchoStretch/kstuff-ng",
-        "description": "暂无描述",
-        "language": {
-          "name": "C",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1126,
-          "forks": 43
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/98502641?v=4"
-        ],
-        "tags": [
-          "#C"
         ]
       },
       {
@@ -144,8 +144,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 982,
-          "forks": 271
+          "totalStars": 1187,
+          "forks": 310
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/180109455?v=4"
@@ -156,19 +156,19 @@
       },
       {
         "rank": 8,
-        "name": "MiniMax-AI/MiniMax-M4",
-        "description": "暂无描述",
+        "name": "rinbayconra1977/mit-institute-free-ai-api",
+        "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
         "language": {
           "name": "Unknown",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 944,
-          "forks": 35
+          "totalStars": 1184,
+          "forks": 26
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/194880281?v=4"
+          "https://avatars.githubusercontent.com/u/356368706?v=4"
         ],
         "tags": [
           "#Trending"
@@ -176,42 +176,42 @@
       },
       {
         "rank": 9,
-        "name": "wespreadjam/openaeo",
+        "name": "EchoStretch/kstuff-ng",
         "description": "暂无描述",
         "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 921,
-          "forks": 99
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/227276087?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 10,
-        "name": "antfu/img-auto-parallax",
-        "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-        "language": {
-          "name": "TypeScript",
+          "name": "C",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 901,
-          "forks": 37
+          "totalStars": 1180,
+          "forks": 44
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/11247099?v=4"
+          "https://avatars.githubusercontent.com/u/98502641?v=4"
         ],
         "tags": [
-          "#TypeScript"
+          "#C"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "okimesem1983/blender-ai-mcp-addon",
+        "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+        "language": {
+          "name": "Unknown",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1171,
+          "forks": 3
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/356377441?v=4"
+        ],
+        "tags": [
+          "#Trending"
         ]
       }
     ],
@@ -226,8 +226,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1481,
-          "forks": 155
+          "totalStars": 1653,
+          "forks": 185
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/218414541?v=4"
@@ -238,19 +238,19 @@
       },
       {
         "rank": 2,
-        "name": "wespreadjam/openaeo",
-        "description": "暂无描述",
+        "name": "seeARMS/keystone",
+        "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 921,
-          "forks": 99
+          "totalStars": 1115,
+          "forks": 125
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/227276087?v=4"
+          "https://avatars.githubusercontent.com/u/3957773?v=4"
         ],
         "tags": [
           "#Python"
@@ -266,8 +266,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 799,
-          "forks": 243
+          "totalStars": 910,
+          "forks": 263
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263135446?v=4"
@@ -278,26 +278,6 @@
       },
       {
         "rank": 4,
-        "name": "seeARMS/keystone",
-        "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 794,
-          "forks": 96
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/3957773?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 5,
         "name": "RX-003/g1-multiline-research",
         "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
         "language": {
@@ -306,8 +286,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 771,
-          "forks": 377
+          "totalStars": 865,
+          "forks": 406
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/81676535?v=4"
@@ -317,7 +297,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "sarvarbekabdupattoyev/dictator-win",
         "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
         "language": {
@@ -326,7 +306,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 753,
+          "totalStars": 759,
           "forks": 5
         },
         "contributors": [
@@ -337,7 +317,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "LumineResearch/Lumine2",
         "description": "暂无描述",
         "language": {
@@ -346,8 +326,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 627,
-          "forks": 66
+          "totalStars": 667,
+          "forks": 71
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/363091470?v=4"
@@ -357,7 +337,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "xuliang2024/wechat-notify-agent",
         "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
         "language": {
@@ -366,11 +346,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 473,
-          "forks": 61
+          "totalStars": 505,
+          "forks": 63
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/3852922?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "viante-ai/free-face-recognition",
+        "description": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 455,
+          "forks": 354
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/362051346?v=4"
         ],
         "tags": [
           "#Python"
@@ -386,8 +386,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 322,
-          "forks": 27
+          "totalStars": 427,
+          "forks": 36
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/170191990?v=4"
@@ -398,19 +398,19 @@
       },
       {
         "rank": 10,
-        "name": "Steller-Chen/VideoRSI-code",
-        "description": "Code for VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+        "name": "eunomia-bpf/ebpfos",
+        "description": "Compile Linux into eBPF and make it a dynamically composable operating system",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 297,
-          "forks": 5
+          "totalStars": 339,
+          "forks": 15
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/151318945?v=4"
+          "https://avatars.githubusercontent.com/u/111646515?v=4"
         ],
         "tags": [
           "#Python"
@@ -420,66 +420,6 @@
     "JavaScript": [
       {
         "rank": 1,
-        "name": "mocasus/unprompted",
-        "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 659,
-          "forks": 20
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/137678581?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 2,
-        "name": "matheusmongarde/zapflow",
-        "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 363,
-          "forks": 99
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/215304812?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 3,
-        "name": "xikhar/pixelcore",
-        "description": "An Agent Skill for making pixel art games and animations",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 292,
-          "forks": 24
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/215908419?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 4,
         "name": "huladabang/luci-theme-maofan",
         "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
         "language": {
@@ -488,8 +428,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 264,
-          "forks": 28
+          "totalStars": 458,
+          "forks": 45
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/47854242?v=4"
@@ -499,7 +439,47 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 2,
+        "name": "xikhar/pixelcore",
+        "description": "An Agent Skill for making pixel art games and animations",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 439,
+          "forks": 42
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/215908419?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "matheusmongarde/zapflow",
+        "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 389,
+          "forks": 110
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/215304812?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 4,
         "name": "Amanshakya-code/BitsLogicReelAutomation",
         "description": "暂无描述",
         "language": {
@@ -508,8 +488,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 249,
-          "forks": 77
+          "totalStars": 253,
+          "forks": 82
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/64690177?v=4"
@@ -519,7 +499,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "gaoz34472-oss/water-floor-model",
         "description": "Plan water-based underfloor heating room by room. Estimate indoor temperatures, heat loss, loop pressure drop, pipe lengths, and costs, then draw and check your layout offline.",
         "language": {
@@ -528,7 +508,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 169,
+          "totalStars": 180,
           "forks": 0
         },
         "contributors": [
@@ -539,7 +519,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "GordenSun/marble-drop-mv",
         "description": "小球坠落视频通用版：一条命令把一首歌做成小球沿墙弹跳下落的卡点 MV（人声逐字卡点、真实歌词上墙、按歌词配道具和贴纸、首尾无缝循环）。不需要语音识别和图片模型。",
         "language": {
@@ -548,8 +528,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 165,
-          "forks": 37
+          "totalStars": 174,
+          "forks": 40
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/3281492?v=4"
@@ -559,27 +539,7 @@
         ]
       },
       {
-        "rank": 8,
-        "name": "Ercelcan/Comfyui-H3Anim",
-        "description": "ComfyUI custom node for MiniMax H3 animation generation, transparency, and sprite-sheet export.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 119,
-          "forks": 11
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/93153534?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 9,
+        "rank": 7,
         "name": "willdphan/willphan-skills",
         "description": "Agent skills for making and showing interface work.",
         "language": {
@@ -588,8 +548,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 114,
-          "forks": 5
+          "totalStars": 150,
+          "forks": 6
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/95723185?v=4"
@@ -599,20 +559,60 @@
         ]
       },
       {
-        "rank": 10,
-        "name": "DitchProviderSnap/adbelabs",
-        "description": "暂无描述",
+        "rank": 8,
+        "name": "ethanplusai/designtaste",
+        "description": "Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 103,
-          "forks": 0
+          "totalStars": 133,
+          "forks": 16
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/351312813?v=4"
+          "https://avatars.githubusercontent.com/u/249879463?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Minglink/Antigravity-jailbreak",
+        "description": "无限N代-反重力 · Antigravity 分层破甲引擎 反重力Gemini 4系列通用破甲   项目由 O站 https://openorigin.link/ 支持构建",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 124,
+          "forks": 43
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/108618469?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "AlanUncommon/anormal-vfx-pix",
+        "description": "this is vfx studio for pix-vfx,it provider a methond to combine vfx,then you can make a nice pix_vfx so fast",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 121,
+          "forks": 27
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/167724291?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -630,8 +630,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3360,
-          "forks": 209
+          "totalStars": 3850,
+          "forks": 240
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/100222176?v=4"
@@ -650,8 +650,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 525,
-          "forks": 224
+          "totalStars": 634,
+          "forks": 291
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/58097612?v=4"
@@ -662,26 +662,6 @@
       },
       {
         "rank": 3,
-        "name": "sfumato-ai/tela",
-        "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5 (v0.4.1)",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 457,
-          "forks": 39
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/357903575?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 4,
         "name": "imbbbbb/bb-cast",
         "description": "Local-network APK installer, remote typing & web remote for Android TV / Android TV 局域网推送安装、远程输入与手机遥控",
         "language": {
@@ -690,11 +670,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 327,
+          "totalStars": 342,
           "forks": 16
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/69034385?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "CabbirdAP/Kibo",
+        "description": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 258,
+          "forks": 63
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/361463358?v=4"
         ],
         "tags": [
           "#C++"
@@ -710,8 +710,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 223,
-          "forks": 18
+          "totalStars": 228,
+          "forks": 19
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/201222836?v=4"
@@ -722,66 +722,6 @@
       },
       {
         "rank": 6,
-        "name": "yzddmr6/onepluspad-2pro-macos",
-        "description": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 206,
-          "forks": 38
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/46088090?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 7,
-        "name": "CabbirdAP/Kibo",
-        "description": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 196,
-          "forks": 50
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/361463358?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 8,
-        "name": "Chanyouhi/OpenWsa",
-        "description": "OpenWsa — Open-Source Android 15 Subsystem for Windows | 面向 Windows 的开源 Android 15 子系统",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 176,
-          "forks": 13
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/217038210?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 9,
         "name": "tsssgoofy/lowtide-vi",
         "description": "From-scratch C++ layer for running an x64 console game on Windows, replacing its graphics side with PC Direct3D 12. Work in progress, no promises.",
         "language": {
@@ -801,7 +741,27 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 7,
+        "name": "pgarba/kraftwerk",
+        "description": "An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX, JavaScript).",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 150,
+          "forks": 8
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/9589343?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 8,
         "name": "aks796/Vista",
         "description": "PlayStation Vita games on the Nintendo Switch, running natively",
         "language": {
@@ -810,11 +770,51 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 135,
-          "forks": 1
+          "totalStars": 139,
+          "forks": 2
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/279920422?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "satellitedown/qwengine",
+        "description": "C++20/CUDA inference engine for Qwen4-35B-A3B (NVFP4) on a single RTX 5090",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 84,
+          "forks": 12
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/331533552?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "ruyo/Chiffon",
+        "description": "暂无描述",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 76,
+          "forks": 6
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/6472835?v=4"
         ],
         "tags": [
           "#C++"
