@@ -1,14 +1,13 @@
 {
-  "lastUpdate": "2026/12/06 06:45:42",
+  "lastUpdate": "2026/12/07 06:05:09",
   "charts": {
     "languageDistribution": {
       "Rust": 2,
-      "C++": 1,
       "HLSL": 1,
-      "Python": 1,
+      "C++": 1,
+      "Python": 2,
       "HTML": 1,
-      "Go": 1,
-      "C": 1
+      "JavaScript": 1
     },
     "starGrowth": {}
   },
@@ -24,8 +23,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 10232,
-          "forks": 809
+          "totalStars": 11621,
+          "forks": 945
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263823322?v=4"
@@ -36,6 +35,26 @@
       },
       {
         "rank": 2,
+        "name": "larpcity/larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "language": {
+          "name": "HLSL",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 6621,
+          "forks": 1206
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/365798485?v=4"
+        ],
+        "tags": [
+          "#HLSL"
+        ]
+      },
+      {
+        "rank": 3,
         "name": "mxhm11cr/WSM",
         "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
         "language": {
@@ -44,34 +63,14 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3877,
-          "forks": 245
+          "totalStars": 4590,
+          "forks": 290
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/100222176?v=4"
         ],
         "tags": [
           "#C++"
-        ]
-      },
-      {
-        "rank": 3,
-        "name": "gamingwithhomie/larp",
-        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-        "language": {
-          "name": "HLSL",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 3045,
-          "forks": 528
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/91866336?v=4"
-        ],
-        "tags": [
-          "#HLSL"
         ]
       },
       {
@@ -84,8 +83,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1950,
-          "forks": 104
+          "totalStars": 2661,
+          "forks": 147
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/14957082?v=4"
@@ -104,8 +103,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1658,
-          "forks": 185
+          "totalStars": 1742,
+          "forks": 196
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/218414541?v=4"
@@ -116,46 +115,6 @@
       },
       {
         "rank": 6,
-        "name": "paipiange/uncensored-nsfw-ai-zh",
-        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-        "language": {
-          "name": "HTML",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1271,
-          "forks": 261
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/133310917?v=4"
-        ],
-        "tags": [
-          "#HTML"
-        ]
-      },
-      {
-        "rank": 7,
-        "name": "rinbayconra1977/mit-institute-free-ai-api",
-        "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-        "language": {
-          "name": "Unknown",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1222,
-          "forks": 26
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/356368706?v=4"
-        ],
-        "tags": [
-          "#Trending"
-        ]
-      },
-      {
-        "rank": 8,
         "name": "okimesem1983/blender-ai-mcp-addon",
         "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
         "language": {
@@ -164,8 +123,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1205,
-          "forks": 3
+          "totalStars": 1580,
+          "forks": 5
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/356377441?v=4"
@@ -175,43 +134,83 @@
         ]
       },
       {
-        "rank": 9,
-        "name": "Futureppo/fuck_baidunetdisk",
-        "description": "去你妈的限速，百度网盘不限速下载！",
+        "rank": 7,
+        "name": "paipiange/uncensored-nsfw-ai-zh",
+        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
         "language": {
-          "name": "Go",
+          "name": "HTML",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1195,
-          "forks": 315
+          "totalStars": 1298,
+          "forks": 265
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/180109455?v=4"
+          "https://avatars.githubusercontent.com/u/133310917?v=4"
         ],
         "tags": [
-          "#Go"
+          "#HTML"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "seeARMS/keystone",
+        "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1221,
+          "forks": 137
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/3957773?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "MiniMax-AI/MiniMax-M4",
+        "description": "暂无描述",
+        "language": {
+          "name": "Unknown",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1131,
+          "forks": 51
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/194880281?v=4"
+        ],
+        "tags": [
+          "#Trending"
         ]
       },
       {
         "rank": 10,
-        "name": "EchoStretch/kstuff-ng",
-        "description": "暂无描述",
+        "name": "HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
         "language": {
-          "name": "C",
-          "color": "text-gray-500"
+          "name": "JavaScript",
+          "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1182,
-          "forks": 44
+          "totalStars": 1073,
+          "forks": 115
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/98502641?v=4"
+          "https://avatars.githubusercontent.com/u/118165258?v=4"
         ],
         "tags": [
-          "#C"
+          "#JavaScript"
         ]
       }
     ],
@@ -226,8 +225,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1658,
-          "forks": 185
+          "totalStars": 1742,
+          "forks": 196
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/218414541?v=4"
@@ -246,8 +245,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1118,
-          "forks": 125
+          "totalStars": 1221,
+          "forks": 137
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/3957773?v=4"
@@ -258,26 +257,6 @@
       },
       {
         "rank": 3,
-        "name": "NebuSec/ArtexPot",
-        "description": "Honeypots that hack the hacking agent back",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 915,
-          "forks": 264
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/263135446?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 4,
         "name": "RX-003/g1-multiline-research",
         "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
         "language": {
@@ -286,8 +265,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 870,
-          "forks": 409
+          "totalStars": 1000,
+          "forks": 439
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/81676535?v=4"
@@ -297,7 +276,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "sarvarbekabdupattoyev/dictator-win",
         "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
         "language": {
@@ -306,7 +285,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 759,
+          "totalStars": 757,
           "forks": 5
         },
         "contributors": [
@@ -317,47 +296,27 @@
         ]
       },
       {
+        "rank": 5,
+        "name": "datawhalechina/how-agentic",
+        "description": "📚 《从零开始设计智能体》",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 511,
+          "forks": 43
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/46047812?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
         "rank": 6,
-        "name": "LumineResearch/Lumine2",
-        "description": "暂无描述",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 669,
-          "forks": 71
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/363091470?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 7,
-        "name": "xuliang2024/wechat-notify-agent",
-        "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 505,
-          "forks": 63
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/3852922?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 8,
         "name": "viante-ai/free-face-recognition",
         "description": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
         "language": {
@@ -366,8 +325,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 456,
-          "forks": 354
+          "totalStars": 455,
+          "forks": 353
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/362051346?v=4"
@@ -377,27 +336,7 @@
         ]
       },
       {
-        "rank": 9,
-        "name": "HappyFox001/CleanJepa",
-        "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 428,
-          "forks": 36
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/170191990?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 10,
+        "rank": 7,
         "name": "eunomia-bpf/ebpfos",
         "description": "Compile Linux into eBPF and make it a dynamically composable operating system",
         "language": {
@@ -406,11 +345,71 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 339,
-          "forks": 15
+          "totalStars": 360,
+          "forks": 17
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/111646515?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "suyash-singh101/fast-dpdfnet",
+        "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 251,
+          "forks": 20
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/89455838?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "PramaLLC/BEN3",
+        "description": "BEN3 — Image and video background removal",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 222,
+          "forks": 11
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/157913250?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "florianjsun/google-one-multiline",
+        "description": "Google Play Billing 9.1.0 multi-line subscription tool",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 218,
+          "forks": 34
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/10021769?v=4"
         ],
         "tags": [
           "#Python"
@@ -420,19 +419,19 @@
     "JavaScript": [
       {
         "rank": 1,
-        "name": "huladabang/luci-theme-maofan",
-        "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+        "name": "HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 461,
-          "forks": 46
+          "totalStars": 1073,
+          "forks": 115
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/47854242?v=4"
+          "https://avatars.githubusercontent.com/u/118165258?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -448,8 +447,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 455,
-          "forks": 43
+          "totalStars": 1043,
+          "forks": 100
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/215908419?v=4"
@@ -460,6 +459,26 @@
       },
       {
         "rank": 3,
+        "name": "huladabang/luci-theme-maofan",
+        "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 558,
+          "forks": 55
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/47854242?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 4,
         "name": "matheusmongarde/zapflow",
         "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
         "language": {
@@ -468,8 +487,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 389,
-          "forks": 111
+          "totalStars": 410,
+          "forks": 118
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/215304812?v=4"
@@ -479,8 +498,8 @@
         ]
       },
       {
-        "rank": 4,
-        "name": "Amanshakya-code/BitsLogicReelAutomation",
+        "rank": 5,
+        "name": "DitchProviderSnap/adbelabs",
         "description": "暂无描述",
         "language": {
           "name": "JavaScript",
@@ -488,31 +507,11 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 253,
-          "forks": 82
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/64690177?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 5,
-        "name": "gaoz34472-oss/water-floor-model",
-        "description": "Plan water-based underfloor heating room by room. Estimate indoor temperatures, heat loss, loop pressure drop, pipe lengths, and costs, then draw and check your layout offline.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 181,
+          "totalStars": 195,
           "forks": 0
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/362914866?v=4"
+          "https://avatars.githubusercontent.com/u/351312813?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -528,8 +527,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 174,
-          "forks": 40
+          "totalStars": 178,
+          "forks": 41
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/3281492?v=4"
@@ -540,46 +539,6 @@
       },
       {
         "rank": 7,
-        "name": "willdphan/willphan-skills",
-        "description": "Agent skills for making and showing interface work.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 150,
-          "forks": 6
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/95723185?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 8,
-        "name": "ethanplusai/designtaste",
-        "description": "Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 135,
-          "forks": 16
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/249879463?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 9,
         "name": "Minglink/Antigravity-jailbreak",
         "description": "无限N代-反重力 · Antigravity 分层破甲引擎 反重力Gemini 4系列通用破甲   项目由 O站 https://openorigin.link/ 支持构建",
         "language": {
@@ -588,8 +547,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 125,
-          "forks": 44
+          "totalStars": 178,
+          "forks": 58
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/108618469?v=4"
@@ -599,20 +558,60 @@
         ]
       },
       {
-        "rank": 10,
-        "name": "AlanUncommon/anormal-vfx-pix",
-        "description": "this is vfx studio for pix-vfx,it provider a methond to combine vfx,then you can make a nice pix_vfx so fast",
+        "rank": 8,
+        "name": "agnogad/ohmyrust",
+        "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 123,
-          "forks": 27
+          "totalStars": 178,
+          "forks": 7
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/167724291?v=4"
+          "https://avatars.githubusercontent.com/u/224934819?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "murasamelabo/how-ad-works",
+        "description": "How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 171,
+          "forks": 6
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/35388078?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "ethanplusai/designtaste",
+        "description": "Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 166,
+          "forks": 19
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/249879463?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -630,8 +629,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3877,
-          "forks": 245
+          "totalStars": 4590,
+          "forks": 290
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/100222176?v=4"
@@ -642,19 +641,19 @@
       },
       {
         "rank": 2,
-        "name": "3kh0/portal-2",
-        "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
+        "name": "MiniMax-AI/MFlashKV",
+        "description": "暂无描述",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 636,
-          "forks": 291
+          "totalStars": 494,
+          "forks": 46
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/58097612?v=4"
+          "https://avatars.githubusercontent.com/u/194880281?v=4"
         ],
         "tags": [
           "#C++"
@@ -662,26 +661,6 @@
       },
       {
         "rank": 3,
-        "name": "imbbbbb/bb-cast",
-        "description": "Local-network APK installer, remote typing & web remote for Android TV / Android TV 局域网推送安装、远程输入与手机遥控",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 343,
-          "forks": 17
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/69034385?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 4,
         "name": "CabbirdAP/Kibo",
         "description": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
         "language": {
@@ -690,8 +669,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 266,
-          "forks": 65
+          "totalStars": 324,
+          "forks": 74
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/361463358?v=4"
@@ -701,7 +680,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "paoloanzn/ane-native",
         "description": "Inference library for the Apple Neural Engine (ANE).",
         "language": {
@@ -710,7 +689,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 229,
+          "totalStars": 234,
           "forks": 19
         },
         "contributors": [
@@ -721,7 +700,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "pgarba/kraftwerk",
         "description": "An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX, JavaScript).",
         "language": {
@@ -730,8 +709,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 156,
-          "forks": 8
+          "totalStars": 215,
+          "forks": 15
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/9589343?v=4"
@@ -741,7 +720,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "tsssgoofy/lowtide-vi",
         "description": "From-scratch C++ layer for running an x64 console game on Windows, replacing its graphics side with PC Direct3D 12. Work in progress, no promises.",
         "language": {
@@ -750,7 +729,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 156,
+          "totalStars": 153,
           "forks": 15
         },
         "contributors": [
@@ -761,7 +740,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "aks796/Vista",
         "description": "PlayStation Vita games on the Nintendo Switch, running natively",
         "language": {
@@ -770,8 +749,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 139,
-          "forks": 2
+          "totalStars": 153,
+          "forks": 3
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/279920422?v=4"
@@ -781,7 +760,7 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "satellitedown/qwengine",
         "description": "C++20/CUDA inference engine for Qwen4-35B-A3B (NVFP4) on a single RTX 5090",
         "language": {
@@ -790,8 +769,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 87,
-          "forks": 12
+          "totalStars": 143,
+          "forks": 22
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/331533552?v=4"
@@ -801,20 +780,40 @@
         ]
       },
       {
-        "rank": 10,
-        "name": "ruyo/Chiffon",
-        "description": "暂无描述",
+        "rank": 9,
+        "name": "3kh0/left-4-dead-2",
+        "description": "Left 4 Dead 2's source code, with files from the earliest Terror Strike prototype",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 76,
-          "forks": 6
+          "totalStars": 100,
+          "forks": 31
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/6472835?v=4"
+          "https://avatars.githubusercontent.com/u/58097612?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "vornoff/neogeo-launcher",
+        "description": "Runs Neo Geo CD and cartridge games as statically recompiled native code - no emulator, no game data included",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 71,
+          "forks": 3
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/190711345?v=4"
         ],
         "tags": [
           "#C++"
