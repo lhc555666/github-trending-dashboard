@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/10 12:53:26",
+  "lastUpdate": "2026/12/10 13:52:51",
   "charts": {
     "languageDistribution": {
       "HLSL": 1,
@@ -22,8 +22,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 15129,
-          "forks": 2418
+          "totalStars": 15198,
+          "forks": 2425
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/365798485?v=4"
@@ -42,8 +42,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5582,
-          "forks": 515
+          "totalStars": 5612,
+          "forks": 517
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/118165258?v=4"
@@ -62,8 +62,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4100,
-          "forks": 599
+          "totalStars": 4120,
+          "forks": 603
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/184302462?v=4"
@@ -82,8 +82,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3521,
-          "forks": 471
+          "totalStars": 3686,
+          "forks": 483
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4233744?v=4"
@@ -102,8 +102,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2792,
-          "forks": 280
+          "totalStars": 2799,
+          "forks": 281
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/194880281?v=4"
@@ -122,8 +122,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2630,
-          "forks": 1319
+          "totalStars": 2663,
+          "forks": 1335
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/361869142?v=4"
@@ -142,8 +142,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2345,
-          "forks": 197
+          "totalStars": 2356,
+          "forks": 198
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/215908419?v=4"
@@ -154,26 +154,6 @@
       },
       {
         "rank": 8,
-        "name": "sai2fast/zword",
-        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-        "language": {
-          "name": "Rust",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2003,
-          "forks": 244
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/87082093?v=4"
-        ],
-        "tags": [
-          "#Rust"
-        ]
-      },
-      {
-        "rank": 9,
         "name": "51bodila/quant-trading-math",
         "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
         "language": {
@@ -182,14 +162,34 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1951,
-          "forks": 463
+          "totalStars": 2070,
+          "forks": 495
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/360441996?v=4"
         ],
         "tags": [
           "#Python"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "sai2fast/zword",
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+        "language": {
+          "name": "Rust",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 2012,
+          "forks": 245
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/87082093?v=4"
+        ],
+        "tags": [
+          "#Rust"
         ]
       },
       {
@@ -202,8 +202,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1785,
-          "forks": 108
+          "totalStars": 1795,
+          "forks": 109
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/235264856?v=4"
@@ -224,8 +224,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4100,
-          "forks": 599
+          "totalStars": 4120,
+          "forks": 603
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/184302462?v=4"
@@ -244,8 +244,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2630,
-          "forks": 1319
+          "totalStars": 2663,
+          "forks": 1335
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/361869142?v=4"
@@ -264,8 +264,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1951,
-          "forks": 463
+          "totalStars": 2070,
+          "forks": 495
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/360441996?v=4"
@@ -284,7 +284,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1452,
+          "totalStars": 1465,
           "forks": 138
         },
         "contributors": [
@@ -304,8 +304,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1189,
-          "forks": 163
+          "totalStars": 1193,
+          "forks": 164
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/133188292?v=4"
@@ -344,8 +344,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 791,
-          "forks": 43
+          "totalStars": 800,
+          "forks": 44
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/2695301?v=4"
@@ -364,7 +364,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 634,
+          "totalStars": 636,
           "forks": 50
         },
         "contributors": [
@@ -384,8 +384,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 570,
-          "forks": 59
+          "totalStars": 576,
+          "forks": 61
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/256623585?v=4"
@@ -404,7 +404,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 505,
+          "totalStars": 506,
           "forks": 20
         },
         "contributors": [
@@ -426,8 +426,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5582,
-          "forks": 515
+          "totalStars": 5612,
+          "forks": 517
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/118165258?v=4"
@@ -446,8 +446,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2345,
-          "forks": 197
+          "totalStars": 2356,
+          "forks": 198
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/215908419?v=4"
@@ -466,8 +466,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1067,
-          "forks": 110
+          "totalStars": 1077,
+          "forks": 112
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/91340059?v=4"
@@ -506,7 +506,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 395,
+          "totalStars": 396,
           "forks": 67
         },
         "contributors": [
@@ -526,7 +526,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 278,
+          "totalStars": 279,
           "forks": 27
         },
         "contributors": [
@@ -546,8 +546,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 252,
-          "forks": 56
+          "totalStars": 253,
+          "forks": 57
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/261356886?v=4"
@@ -558,6 +558,26 @@
       },
       {
         "rank": 8,
+        "name": "michaelheina/threejs-cinematic-skill-for-agents",
+        "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 241,
+          "forks": 28
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/154630151?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 9,
         "name": "byJoey/cfnew-node",
         "description": "用 Node.js 跑的 VLESS 节点，能部署到 Enzonic Deploy 这类免费 PaaS，订阅和优选沿用 CFnew",
         "language": {
@@ -571,26 +591,6 @@
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/36790372?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 9,
-        "name": "michaelheina/threejs-cinematic-skill-for-agents",
-        "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 240,
-          "forks": 28
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/154630151?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -628,8 +628,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3521,
-          "forks": 471
+          "totalStars": 3686,
+          "forks": 483
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4233744?v=4"
@@ -648,8 +648,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2792,
-          "forks": 280
+          "totalStars": 2799,
+          "forks": 281
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/194880281?v=4"
@@ -668,7 +668,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 422,
+          "totalStars": 423,
           "forks": 13
         },
         "contributors": [
@@ -688,8 +688,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 324,
-          "forks": 27
+          "totalStars": 326,
+          "forks": 28
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263823322?v=4"
@@ -708,7 +708,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 315,
+          "totalStars": 320,
           "forks": 27
         },
         "contributors": [
@@ -788,7 +788,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 146,
+          "totalStars": 148,
           "forks": 8
         },
         "contributors": [
@@ -808,7 +808,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 136,
+          "totalStars": 137,
           "forks": 52
         },
         "contributors": [
