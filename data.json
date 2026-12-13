@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/13 11:35:04",
+  "lastUpdate": "2026/12/13 12:38:54",
   "charts": {
     "languageDistribution": {
       "C++": 1,
@@ -21,8 +21,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 10856,
-          "forks": 1163
+          "totalStars": 10916,
+          "forks": 1180
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4233744?v=4"
@@ -41,8 +41,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 6029,
-          "forks": 616
+          "totalStars": 6049,
+          "forks": 618
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/360441996?v=4"
@@ -61,7 +61,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4490,
+          "totalStars": 4493,
           "forks": 665
         },
         "contributors": [
@@ -81,7 +81,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3699,
+          "totalStars": 3705,
           "forks": 830
         },
         "contributors": [
@@ -101,8 +101,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3020,
-          "forks": 128
+          "totalStars": 3027,
+          "forks": 131
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/141221163?v=4"
@@ -113,26 +113,6 @@
       },
       {
         "rank": 6,
-        "name": "Misakago/langcore-live2d-studio",
-        "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-        "language": {
-          "name": "TypeScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 3016,
-          "forks": 342
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/114428061?v=4"
-        ],
-        "tags": [
-          "#TypeScript"
-        ]
-      },
-      {
-        "rank": 7,
         "name": "anshpay/simbox",
         "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
         "language": {
@@ -141,14 +121,34 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3010,
-          "forks": 287
+          "totalStars": 3025,
+          "forks": 288
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/180309482?v=4"
         ],
         "tags": [
           "#Python"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Misakago/langcore-live2d-studio",
+        "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+        "language": {
+          "name": "TypeScript",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 3022,
+          "forks": 343
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/114428061?v=4"
+        ],
+        "tags": [
+          "#TypeScript"
         ]
       },
       {
@@ -161,7 +161,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2725,
+          "totalStars": 2731,
           "forks": 340
         },
         "contributors": [
@@ -181,8 +181,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2645,
-          "forks": 320
+          "totalStars": 2649,
+          "forks": 322
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/184302462?v=4"
@@ -201,7 +201,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1700,
+          "totalStars": 1703,
           "forks": 45
         },
         "contributors": [
@@ -223,8 +223,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 6029,
-          "forks": 616
+          "totalStars": 6049,
+          "forks": 618
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/360441996?v=4"
@@ -243,7 +243,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4490,
+          "totalStars": 4493,
           "forks": 665
         },
         "contributors": [
@@ -263,7 +263,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3699,
+          "totalStars": 3705,
           "forks": 830
         },
         "contributors": [
@@ -283,8 +283,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3010,
-          "forks": 287
+          "totalStars": 3025,
+          "forks": 288
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/180309482?v=4"
@@ -303,8 +303,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2645,
-          "forks": 320
+          "totalStars": 2649,
+          "forks": 322
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/184302462?v=4"
@@ -323,8 +323,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1617,
-          "forks": 125
+          "totalStars": 1670,
+          "forks": 129
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/209436471?v=4"
@@ -343,7 +343,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1551,
+          "totalStars": 1566,
           "forks": 202
         },
         "contributors": [
@@ -363,8 +363,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1048,
-          "forks": 108
+          "totalStars": 1050,
+          "forks": 109
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/7701063?v=4"
@@ -383,7 +383,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 944,
+          "totalStars": 948,
           "forks": 104
         },
         "contributors": [
@@ -425,7 +425,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 716,
+          "totalStars": 719,
           "forks": 52
         },
         "contributors": [
@@ -445,7 +445,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 547,
+          "totalStars": 558,
           "forks": 4
         },
         "contributors": [
@@ -485,7 +485,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 418,
+          "totalStars": 419,
           "forks": 44
         },
         "contributors": [
@@ -505,7 +505,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 392,
+          "totalStars": 393,
           "forks": 34
         },
         "contributors": [
@@ -525,7 +525,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 315,
+          "totalStars": 335,
           "forks": 34
         },
         "contributors": [
@@ -537,6 +537,26 @@
       },
       {
         "rank": 7,
+        "name": "SamG-Coder/ProcThreeTree",
+        "description": "暂无描述",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 277,
+          "forks": 43
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/13449963?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 8,
         "name": "lxe/inference-optimization",
         "description": "A Markdown-first library of inference optimization techniques, with ranked search and a read-only API.",
         "language": {
@@ -550,26 +570,6 @@
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1486609?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 8,
-        "name": "SamG-Coder/ProcThreeTree",
-        "description": "暂无描述",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 271,
-          "forks": 42
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/13449963?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -605,8 +605,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 233,
-          "forks": 37
+          "totalStars": 234,
+          "forks": 38
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/59044071?v=4"
@@ -627,8 +627,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 10856,
-          "forks": 1163
+          "totalStars": 10916,
+          "forks": 1180
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4233744?v=4"
@@ -647,8 +647,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 843,
-          "forks": 80
+          "totalStars": 875,
+          "forks": 85
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/130558610?v=4"
@@ -667,8 +667,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 457,
-          "forks": 38
+          "totalStars": 459,
+          "forks": 39
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/365798485?v=4"
@@ -727,7 +727,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 213,
+          "totalStars": 215,
           "forks": 4
         },
         "contributors": [
@@ -747,7 +747,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 207,
+          "totalStars": 206,
           "forks": 6
         },
         "contributors": [
@@ -787,7 +787,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 143,
+          "totalStars": 144,
           "forks": 30
         },
         "contributors": [
