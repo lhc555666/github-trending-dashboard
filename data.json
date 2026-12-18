@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/18 03:52:16",
+  "lastUpdate": "2026/12/18 04:43:53",
   "charts": {
     "languageDistribution": {
       "Python": 3,
@@ -22,8 +22,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 26639,
-          "forks": 4697
+          "totalStars": 26785,
+          "forks": 4720
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/72222865?v=4"
@@ -42,8 +42,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4955,
-          "forks": 698
+          "totalStars": 4980,
+          "forks": 700
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4406511?v=4"
@@ -54,26 +54,6 @@
       },
       {
         "rank": 3,
-        "name": "anomalyco/blood",
-        "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-        "language": {
-          "name": "Unknown",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2396,
-          "forks": 33
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/66570915?v=4"
-        ],
-        "tags": [
-          "#Trending"
-        ]
-      },
-      {
-        "rank": 4,
         "name": "lymvista/DeskDive",
         "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "language": {
@@ -82,14 +62,34 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2379,
-          "forks": 281
+          "totalStars": 2400,
+          "forks": 289
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/198450792?v=4"
         ],
         "tags": [
           "#Rust"
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "anomalyco/blood",
+        "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+        "language": {
+          "name": "Unknown",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 2399,
+          "forks": 33
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/66570915?v=4"
+        ],
+        "tags": [
+          "#Trending"
         ]
       },
       {
@@ -102,8 +102,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1703,
-          "forks": 240
+          "totalStars": 1723,
+          "forks": 242
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/2115888?v=4"
@@ -122,8 +122,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1665,
-          "forks": 208
+          "totalStars": 1697,
+          "forks": 213
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/369719020?v=4"
@@ -142,7 +142,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1277,
+          "totalStars": 1281,
           "forks": 95
         },
         "contributors": [
@@ -162,8 +162,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1135,
-          "forks": 229
+          "totalStars": 1154,
+          "forks": 231
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263625318?v=4"
@@ -174,26 +174,6 @@
       },
       {
         "rank": 9,
-        "name": "zhenbai123/GPT-code-video-skills",
-        "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1085,
-          "forks": 134
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/134506645?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 10,
         "name": "cayden970207/nb3-pixel-character-craft",
         "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
         "language": {
@@ -202,11 +182,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1083,
-          "forks": 124
+          "totalStars": 1087,
+          "forks": 126
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/254628825?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "zhenbai123/GPT-code-video-skills",
+        "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1086,
+          "forks": 134
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/134506645?v=4"
         ],
         "tags": [
           "#Python"
@@ -224,8 +224,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 26640,
-          "forks": 4697
+          "totalStars": 26785,
+          "forks": 4720
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/72222865?v=4"
@@ -236,26 +236,6 @@
       },
       {
         "rank": 2,
-        "name": "zhenbai123/GPT-code-video-skills",
-        "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1085,
-          "forks": 134
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/134506645?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 3,
         "name": "cayden970207/nb3-pixel-character-craft",
         "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
         "language": {
@@ -264,11 +244,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1083,
-          "forks": 124
+          "totalStars": 1087,
+          "forks": 126
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/254628825?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "zhenbai123/GPT-code-video-skills",
+        "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1086,
+          "forks": 134
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/134506645?v=4"
         ],
         "tags": [
           "#Python"
@@ -284,8 +284,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 893,
-          "forks": 112
+          "totalStars": 894,
+          "forks": 113
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/3816997?v=4"
@@ -304,7 +304,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 823,
+          "totalStars": 825,
           "forks": 284
         },
         "contributors": [
@@ -324,8 +324,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 761,
-          "forks": 149
+          "totalStars": 763,
+          "forks": 150
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/88694167?v=4"
@@ -345,7 +345,7 @@
         "stats": {
           "todayStars": "-",
           "totalStars": 742,
-          "forks": 80
+          "forks": 81
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1850771?v=4"
@@ -364,7 +364,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 698,
+          "totalStars": 699,
           "forks": 61
         },
         "contributors": [
@@ -384,8 +384,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 692,
-          "forks": 57
+          "totalStars": 694,
+          "forks": 58
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/31594715?v=4"
@@ -404,8 +404,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 665,
-          "forks": 39
+          "totalStars": 673,
+          "forks": 40
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/62083710?v=4"
@@ -426,8 +426,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4955,
-          "forks": 698
+          "totalStars": 4980,
+          "forks": 700
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4406511?v=4"
@@ -446,8 +446,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1704,
-          "forks": 240
+          "totalStars": 1723,
+          "forks": 242
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/2115888?v=4"
@@ -466,8 +466,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1665,
-          "forks": 208
+          "totalStars": 1697,
+          "forks": 213
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/369719020?v=4"
@@ -506,7 +506,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 664,
+          "totalStars": 669,
           "forks": 62
         },
         "contributors": [
@@ -526,7 +526,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 372,
+          "totalStars": 374,
           "forks": 27
         },
         "contributors": [
@@ -586,7 +586,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 318,
+          "totalStars": 319,
           "forks": 83
         },
         "contributors": [
@@ -606,7 +606,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 306,
+          "totalStars": 310,
           "forks": 75
         },
         "contributors": [
@@ -628,8 +628,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 330,
-          "forks": 35
+          "totalStars": 332,
+          "forks": 36
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/116951203?v=4"
@@ -648,7 +648,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 320,
+          "totalStars": 322,
           "forks": 46
         },
         "contributors": [
@@ -768,7 +768,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 199,
+          "totalStars": 200,
           "forks": 73
         },
         "contributors": [
