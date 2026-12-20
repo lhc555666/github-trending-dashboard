@@ -1,13 +1,12 @@
 {
-  "lastUpdate": "2026/12/19 04:36:18",
+  "lastUpdate": "2026/12/20 03:35:32",
   "charts": {
     "languageDistribution": {
-      "Python": 2,
+      "Python": 1,
       "Rust": 2,
       "JavaScript": 3,
       "C": 1,
-      "TypeScript": 1,
-      "PowerShell": 1
+      "TypeScript": 1
     },
     "starGrowth": {}
   },
@@ -23,8 +22,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 31147,
-          "forks": 5402
+          "totalStars": 34071,
+          "forks": 5813
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/72222865?v=4"
@@ -43,8 +42,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 11034,
-          "forks": 586
+          "totalStars": 21532,
+          "forks": 1530
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/76263028?v=4"
@@ -63,8 +62,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5764,
-          "forks": 806
+          "totalStars": 6235,
+          "forks": 889
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4406511?v=4"
@@ -75,26 +74,6 @@
       },
       {
         "rank": 4,
-        "name": "lymvista/DeskDive",
-        "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-        "language": {
-          "name": "Rust",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 3447,
-          "forks": 386
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/198450792?v=4"
-        ],
-        "tags": [
-          "#Rust"
-        ]
-      },
-      {
-        "rank": 5,
         "name": "jonathanmuller/NoModem",
         "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
         "language": {
@@ -103,8 +82,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2806,
-          "forks": 259
+          "totalStars": 5760,
+          "forks": 661
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/2054002?v=4"
@@ -114,7 +93,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "azakhary/humanoit",
         "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
         "language": {
@@ -123,8 +102,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2487,
-          "forks": 364
+          "totalStars": 4268,
+          "forks": 650
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/2115888?v=4"
@@ -134,7 +113,47 @@
         ]
       },
       {
+        "rank": 6,
+        "name": "lymvista/DeskDive",
+        "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+        "language": {
+          "name": "Rust",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 4059,
+          "forks": 440
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/198450792?v=4"
+        ],
+        "tags": [
+          "#Rust"
+        ]
+      },
+      {
         "rank": 7,
+        "name": "the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "language": {
+          "name": "Unknown",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 2685,
+          "forks": 75
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/15170113?v=4"
+        ],
+        "tags": [
+          "#Trending"
+        ]
+      },
+      {
+        "rank": 8,
         "name": "SirilLM/siri-llm",
         "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
         "language": {
@@ -143,8 +162,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2080,
-          "forks": 260
+          "totalStars": 2279,
+          "forks": 273
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/369719020?v=4"
@@ -154,7 +173,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "nexu-io/opentv",
         "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
         "language": {
@@ -163,8 +182,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1498,
-          "forks": 312
+          "totalStars": 1640,
+          "forks": 346
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263625318?v=4"
@@ -174,43 +193,23 @@
         ]
       },
       {
-        "rank": 9,
-        "name": "cayden970207/nb3-pixel-character-craft",
-        "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1200,
-          "forks": 141
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/254628825?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
         "rank": 10,
-        "name": "51bodila/101-percent-of-astra-6.3",
-        "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+        "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+        "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
         "language": {
-          "name": "PowerShell",
+          "name": "Unknown",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1055,
-          "forks": 39
+          "totalStars": 1442,
+          "forks": 2
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/360441996?v=4"
+          "https://avatars.githubusercontent.com/u/225678868?v=4"
         ],
         "tags": [
-          "#PowerShell"
+          "#Trending"
         ]
       }
     ],
@@ -225,8 +224,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 31147,
-          "forks": 5402
+          "totalStars": 34071,
+          "forks": 5813
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/72222865?v=4"
@@ -237,19 +236,19 @@
       },
       {
         "rank": 2,
-        "name": "cayden970207/nb3-pixel-character-craft",
-        "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+        "name": "Bndrwe/bob",
+        "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1200,
-          "forks": 141
+          "totalStars": 1358,
+          "forks": 123
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/254628825?v=4"
+          "https://avatars.githubusercontent.com/u/208378793?v=4"
         ],
         "tags": [
           "#Python"
@@ -257,6 +256,26 @@
       },
       {
         "rank": 3,
+        "name": "emberian/swarmholler",
+        "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1265,
+          "forks": 147
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/704250?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 4,
         "name": "TiElixir/blender-anything",
         "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
         "language": {
@@ -265,8 +284,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 916,
-          "forks": 69
+          "totalStars": 1078,
+          "forks": 77
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/78042195?v=4"
@@ -276,7 +295,7 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "xzx34/PaperDraw",
         "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
         "language": {
@@ -285,8 +304,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 893,
-          "forks": 50
+          "totalStars": 957,
+          "forks": 56
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/62083710?v=4"
@@ -296,7 +315,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "vanwayplus/open_solved_jepa",
         "description": "Open 'Solved JEPA'",
         "language": {
@@ -305,8 +324,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 857,
-          "forks": 171
+          "totalStars": 870,
+          "forks": 172
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/88694167?v=4"
@@ -316,7 +335,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "naklecha/caramel-2",
         "description": "Caramel-2, a voice model that runs on your MacBook",
         "language": {
@@ -325,8 +344,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 758,
-          "forks": 66
+          "totalStars": 791,
+          "forks": 67
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/31594715?v=4"
@@ -336,7 +355,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "ds-kimi/keytremor",
         "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
         "language": {
@@ -345,8 +364,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 734,
-          "forks": 64
+          "totalStars": 760,
+          "forks": 67
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/45228918?v=4"
@@ -356,40 +375,20 @@
         ]
       },
       {
-        "rank": 8,
-        "name": "bharinosha/portfolio-analysis",
-        "description": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 580,
-          "forks": 4
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/272133226?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
         "rank": 9,
-        "name": "arkanapatrick/AI-Waifu-Generator",
-        "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+        "name": "jd-opensource/AnyDive",
+        "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 502,
-          "forks": 0
+          "totalStars": 655,
+          "forks": 55
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/355636980?v=4"
+          "https://avatars.githubusercontent.com/u/75349771?v=4"
         ],
         "tags": [
           "#Python"
@@ -397,19 +396,19 @@
       },
       {
         "rank": 10,
-        "name": "erlansandi76/AI-Futa-Manhwa-Generator",
-        "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+        "name": "khanhduytran0/3uFPSync",
+        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 500,
-          "forks": 0
+          "totalStars": 606,
+          "forks": 128
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/355641855?v=4"
+          "https://avatars.githubusercontent.com/u/40482367?v=4"
         ],
         "tags": [
           "#Python"
@@ -427,8 +426,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5764,
-          "forks": 806
+          "totalStars": 6235,
+          "forks": 889
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/4406511?v=4"
@@ -447,8 +446,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2487,
-          "forks": 364
+          "totalStars": 4268,
+          "forks": 650
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/2115888?v=4"
@@ -467,8 +466,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2080,
-          "forks": 260
+          "totalStars": 2279,
+          "forks": 273
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/369719020?v=4"
@@ -479,19 +478,19 @@
       },
       {
         "rank": 4,
-        "name": "jd-opensource/AnyDive",
-        "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+        "name": "Valen-Team/open-skydive",
+        "description": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 640,
-          "forks": 25
+          "totalStars": 427,
+          "forks": 113
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/75349771?v=4"
+          "https://avatars.githubusercontent.com/u/341766111?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -507,7 +506,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 398,
+          "totalStars": 410,
           "forks": 33
         },
         "contributors": [
@@ -519,46 +518,6 @@
       },
       {
         "rank": 6,
-        "name": "Valen-Team/open-skydive",
-        "description": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 385,
-          "forks": 96
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/341766111?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 7,
-        "name": "earthtojake/swingverse",
-        "description": "Swing between towers through a painted city at sunset. A free browser game in Three.js: explore, or race the clock.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 339,
-          "forks": 94
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/10742417?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 8,
         "name": "Atharvsinh-codez/REA-Web",
         "description": "reverse engineer any website",
         "language": {
@@ -567,8 +526,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 228,
-          "forks": 27
+          "totalStars": 306,
+          "forks": 36
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/201381760?v=4"
@@ -578,20 +537,60 @@
         ]
       },
       {
-        "rank": 9,
-        "name": "waterdolphinkiller/sao-100-floors",
-        "description": "刀劍神域 100 層開源共創計畫 | SAO アインクラッド全100層オープンソース共創プロジェクト | Open-source Aincrad 100-floor world, 3D demos, bosses & lore",
+        "rank": 7,
+        "name": "AryaBandhu/jiwa",
+        "description": "Jiwa: a hands-free voice assistant for Windows and Mac. Say \"Hey Jiwa\" in Hindi, English or Hinglish, and it sees your screen and does the task.",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 225,
-          "forks": 64
+          "totalStars": 256,
+          "forks": 43
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/326396918?v=4"
+          "https://avatars.githubusercontent.com/u/73266677?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "nekt0/free-trading-apis",
+        "description": "OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjustable risk and export bot prompts with MCP.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 244,
+          "forks": 25
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/103429302?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "rafaelvieiradelima/poseidons-kiss",
+        "description": "Take a shit as you should.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 207,
+          "forks": 0
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/78053458?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -621,19 +620,19 @@
     "C++": [
       {
         "rank": 1,
-        "name": "cth9191/cpp-motion-guide",
-        "description": "Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows (Direct3D 11) with two scenes and the WHITEOUT prompts.",
+        "name": "Diamonblack/SkiDownhillLegends",
+        "description": "Ski Downhill Legends | Alpine downhill racing in Unreal Engine 5.9 and C++",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 348,
-          "forks": 51
+          "totalStars": 307,
+          "forks": 5
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/129889057?v=4"
+          "https://avatars.githubusercontent.com/u/87088310?v=4"
         ],
         "tags": [
           "#C++"
@@ -669,7 +668,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 286,
+          "totalStars": 304,
           "forks": 15
         },
         "contributors": [
@@ -689,8 +688,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 231,
-          "forks": 87
+          "totalStars": 242,
+          "forks": 89
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/65425917?v=4"
@@ -701,26 +700,6 @@
       },
       {
         "rank": 5,
-        "name": "Juno-24/sunshine-game-stream-host",
-        "description": "Self-hosted game streaming server for Moonlight remote gaming on Windows PCs and compatible devices.",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 198,
-          "forks": 0
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/367595913?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 6,
         "name": "rfgplk/fibmalloc",
         "description": "an ultra low-latency, Fibonacci Forest memory allocator ",
         "language": {
@@ -729,7 +708,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 186,
+          "totalStars": 190,
           "forks": 3
         },
         "contributors": [
@@ -740,47 +719,7 @@
         ]
       },
       {
-        "rank": 7,
-        "name": "Leaf296/Windows-Timer-Resolution",
-        "description": "Windows timer resolution utility for adjusting system timer intervals and measuring Sleep() precision",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 183,
-          "forks": 0
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/368091384?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 8,
-        "name": "kai59244/Minecraft-Instance-Launcher",
-        "description": "Open-source Minecraft launcher for managing game instances, mods, Forge, Fabric, Quilt and Modrinth on Windows.",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 178,
-          "forks": 0
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/368087462?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 9,
+        "rank": 6,
         "name": "reveny/Samsung-Phone-Emulator",
         "description": "A emulator that runs the samsung stock firmware of a phone without rom modifications.",
         "language": {
@@ -789,8 +728,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 163,
-          "forks": 28
+          "totalStars": 180,
+          "forks": 33
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/113244907?v=4"
@@ -800,20 +739,80 @@
         ]
       },
       {
-        "rank": 10,
-        "name": "umbra-1026/Obs-Studio-Live-Streaming-Screen-Recorder",
-        "description": "Free open-source Windows screen recorder, live streaming, video capture and broadcast software",
+        "rank": 7,
+        "name": "void75109/PrismLauncher-Easy-Instances",
+        "description": "Prism Launcher by its development team: isolated Minecraft instances and mod management. Independent overview.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 155,
+          "totalStars": 139,
           "forks": 0
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/368111092?v=4"
+          "https://avatars.githubusercontent.com/u/366254549?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "marcin-titkin/dynamic-engram-engine",
+        "description": "Offline MoE + Engram C++ inference engine running 35B–57B models on 6–10 W edge CPUs (Intel N100) with zero swap.",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 138,
+          "forks": 34
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/89833320?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Chaotic-Pendulum/Gensokyo-3D",
+        "description": "幻想乡 3D：由 GPT-6.3 Astra 编写代码、程序化生成的东方幻想乡（33 处区域实时漫游 / 35 个 Blender 工程 / 4K 短片）｜Procedural 3D Touhou Gensokyo built with GPT-6.3 Astra",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 100,
+          "forks": 11
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/275905714?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "tetherto/qvac-grid",
+        "description": "High-performance inference engine for large language models",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 97,
+          "forks": 8
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/10565375?v=4"
         ],
         "tags": [
           "#C++"
