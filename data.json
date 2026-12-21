@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/21 03:53:26",
+  "lastUpdate": "2026/12/21 04:51:09",
   "charts": {
     "languageDistribution": {
       "Python": 3,
@@ -22,8 +22,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 36551,
-          "forks": 6208
+          "totalStars": 36622,
+          "forks": 6217
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/72222865?v=4"
@@ -42,8 +42,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 26401,
-          "forks": 2039
+          "totalStars": 26562,
+          "forks": 2048
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/76263028?v=4"
@@ -62,8 +62,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 14033,
-          "forks": 373
+          "totalStars": 14431,
+          "forks": 381
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/15170113?v=4"
@@ -82,8 +82,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 7835,
-          "forks": 953
+          "totalStars": 7910,
+          "forks": 970
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/2054002?v=4"
@@ -102,8 +102,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5557,
-          "forks": 829
+          "totalStars": 5587,
+          "forks": 834
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/2115888?v=4"
@@ -122,8 +122,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4589,
-          "forks": 498
+          "totalStars": 4604,
+          "forks": 499
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/198450792?v=4"
@@ -162,8 +162,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2465,
-          "forks": 212
+          "totalStars": 2483,
+          "forks": 214
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/208378793?v=4"
@@ -182,7 +182,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2407,
+          "totalStars": 2409,
           "forks": 289
         },
         "contributors": [
@@ -202,8 +202,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2071,
-          "forks": 224
+          "totalStars": 2079,
+          "forks": 226
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/704250?v=4"
@@ -224,8 +224,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 36551,
-          "forks": 6208
+          "totalStars": 36622,
+          "forks": 6217
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/72222865?v=4"
@@ -244,8 +244,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2465,
-          "forks": 212
+          "totalStars": 2483,
+          "forks": 214
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/208378793?v=4"
@@ -264,8 +264,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2071,
-          "forks": 224
+          "totalStars": 2079,
+          "forks": 226
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/704250?v=4"
@@ -284,8 +284,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1702,
-          "forks": 297
+          "totalStars": 1723,
+          "forks": 301
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/40482367?v=4"
@@ -304,8 +304,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1646,
-          "forks": 120
+          "totalStars": 1655,
+          "forks": 121
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/78042195?v=4"
@@ -324,7 +324,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1007,
+          "totalStars": 1008,
           "forks": 57
         },
         "contributors": [
@@ -344,7 +344,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 812,
+          "totalStars": 813,
           "forks": 70
         },
         "contributors": [
@@ -356,6 +356,26 @@
       },
       {
         "rank": 8,
+        "name": "jd-opensource/AnyDive",
+        "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 675,
+          "forks": 60
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/75349771?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 9,
         "name": "EschatiaLabs/localdive",
         "description": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npm, npx, Homebrew or Scoop.",
         "language": {
@@ -364,8 +384,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 541,
-          "forks": 113
+          "totalStars": 544,
+          "forks": 115
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/343545633?v=4"
@@ -375,7 +395,7 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "teee000/Roll-JEPA",
         "description": "Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090.",
         "language": {
@@ -384,31 +404,11 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 536,
+          "totalStars": 540,
           "forks": 95
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/50052734?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 10,
-        "name": "alesha-pro/weird-silicon",
-        "description": "Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 515,
-          "forks": 72
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/68546545?v=4"
         ],
         "tags": [
           "#Python"
@@ -426,8 +426,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5557,
-          "forks": 829
+          "totalStars": 5587,
+          "forks": 834
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/2115888?v=4"
@@ -446,7 +446,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2407,
+          "totalStars": 2409,
           "forks": 289
         },
         "contributors": [
@@ -458,26 +458,6 @@
       },
       {
         "rank": 3,
-        "name": "jd-opensource/AnyDive",
-        "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 675,
-          "forks": 60
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/75349771?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 4,
         "name": "Valen-Team/open-skydive",
         "description": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
         "language": {
@@ -486,8 +466,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 492,
-          "forks": 126
+          "totalStars": 493,
+          "forks": 127
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/341766111?v=4"
@@ -497,7 +477,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "AryaBandhu/jiwa",
         "description": "Just say “Hey Jiwa.” An open-source ChatGPT Skydive alternative for Windows and Mac. Open apps, click buttons and arrange windows by voice in Hindi, English or Hinglish.",
         "language": {
@@ -506,8 +486,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 360,
-          "forks": 51
+          "totalStars": 363,
+          "forks": 52
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/73266677?v=4"
@@ -517,7 +497,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "Atharvsinh-codez/REA-Web",
         "description": "reverse engineer any website",
         "language": {
@@ -526,7 +506,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 342,
+          "totalStars": 344,
           "forks": 41
         },
         "contributors": [
@@ -537,7 +517,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "nekt0/free-trading-apis",
         "description": "OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjustable risk and export bot prompts with MCP.",
         "language": {
@@ -557,7 +537,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "kevintngo/handcraft",
         "description": "64 hand animations for both hands at 60 fps. Preview and export in the browser, or use the Blender, glTF and Unreal Engine 5.9 libraries.",
         "language": {
@@ -577,7 +557,7 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "rafaelvieiradelima/poseidons-kiss",
         "description": "Take a shit as you should.",
         "language": {
@@ -586,7 +566,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 211,
+          "totalStars": 212,
           "forks": 0
         },
         "contributors": [
@@ -597,7 +577,7 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "tt-a1i/html-canvas",
         "description": "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent.",
         "language": {
@@ -606,11 +586,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 199,
+          "totalStars": 200,
           "forks": 14
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/53142663?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "tradeseer/seer-proof",
+        "description": "Open research on financial agent evaluation, witnessed decision commitments, counterfactual execution and selective disclosure.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 194,
+          "forks": 0
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/354057170?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -628,8 +628,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 877,
-          "forks": 148
+          "totalStars": 1017,
+          "forks": 183
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/33063398?v=4"
@@ -648,7 +648,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 585,
+          "totalStars": 588,
           "forks": 40
         },
         "contributors": [
@@ -708,7 +708,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 259,
+          "totalStars": 260,
           "forks": 97
         },
         "contributors": [
@@ -728,7 +728,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 196,
+          "totalStars": 199,
           "forks": 15
         },
         "contributors": [
@@ -768,8 +768,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 188,
-          "forks": 33
+          "totalStars": 189,
+          "forks": 35
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/113244907?v=4"
@@ -789,7 +789,7 @@
         "stats": {
           "todayStars": "-",
           "totalStars": 152,
-          "forks": 39
+          "forks": 40
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/89833320?v=4"
