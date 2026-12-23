@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/23 04:43:13",
+  "lastUpdate": "2026/12/23 05:29:06",
   "charts": {
     "languageDistribution": {
       "Rust": 1,
@@ -22,8 +22,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 31673,
-          "forks": 2618
+          "totalStars": 31711,
+          "forks": 2622
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/76263028?v=4"
@@ -42,8 +42,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 22330,
-          "forks": 619
+          "totalStars": 22385,
+          "forks": 620
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/15170113?v=4"
@@ -62,8 +62,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 10670,
-          "forks": 1373
+          "totalStars": 10684,
+          "forks": 1377
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/2054002?v=4"
@@ -82,8 +82,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3131,
-          "forks": 278
+          "totalStars": 3156,
+          "forks": 280
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/208378793?v=4"
@@ -102,8 +102,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2826,
-          "forks": 317
+          "totalStars": 2849,
+          "forks": 321
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/77522916?v=4"
@@ -142,7 +142,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2052,
+          "totalStars": 2053,
           "forks": 353
         },
         "contributors": [
@@ -162,7 +162,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1738,
+          "totalStars": 1740,
           "forks": 461
         },
         "contributors": [
@@ -182,7 +182,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1546,
+          "totalStars": 1547,
           "forks": 90
         },
         "contributors": [
@@ -224,8 +224,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3131,
-          "forks": 278
+          "totalStars": 3156,
+          "forks": 280
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/208378793?v=4"
@@ -244,8 +244,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2826,
-          "forks": 317
+          "totalStars": 2849,
+          "forks": 321
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/77522916?v=4"
@@ -284,7 +284,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2052,
+          "totalStars": 2053,
           "forks": 353
         },
         "contributors": [
@@ -336,26 +336,6 @@
       },
       {
         "rank": 7,
-        "name": "JoasASantos/artex-arsenal-kit",
-        "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 651,
-          "forks": 260
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/34966120?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 8,
         "name": "Taichu-AI/ZDTaichu5.1-4B",
         "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
         "language": {
@@ -364,11 +344,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 641,
+          "totalStars": 662,
           "forks": 2
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/324729787?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "JoasASantos/artex-arsenal-kit",
+        "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 654,
+          "forks": 261
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/34966120?v=4"
         ],
         "tags": [
           "#Python"
@@ -426,7 +426,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 748,
+          "totalStars": 749,
           "forks": 65
         },
         "contributors": [
@@ -446,8 +446,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 452,
-          "forks": 27
+          "totalStars": 456,
+          "forks": 28
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/5335438?v=4"
@@ -486,7 +486,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 394,
+          "totalStars": 396,
           "forks": 46
         },
         "contributors": [
@@ -506,8 +506,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 333,
-          "forks": 42
+          "totalStars": 336,
+          "forks": 43
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/83626012?v=4"
@@ -526,7 +526,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 327,
+          "totalStars": 326,
           "forks": 5
         },
         "contributors": [
@@ -546,7 +546,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 310,
+          "totalStars": 315,
           "forks": 39
         },
         "contributors": [
@@ -628,8 +628,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 392,
-          "forks": 18
+          "totalStars": 398,
+          "forks": 19
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/44366293?v=4"
@@ -648,7 +648,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 309,
+          "totalStars": 310,
           "forks": 37
         },
         "contributors": [
@@ -708,8 +708,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 298,
-          "forks": 24
+          "totalStars": 302,
+          "forks": 25
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/181967107?v=4"
@@ -728,7 +728,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 259,
+          "totalStars": 260,
           "forks": 22
         },
         "contributors": [
@@ -788,8 +788,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 140,
-          "forks": 6
+          "totalStars": 144,
+          "forks": 7
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/90131324?v=4"
