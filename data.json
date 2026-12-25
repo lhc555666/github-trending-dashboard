@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/25 04:33:52",
+  "lastUpdate": "2026/12/25 05:19:05",
   "charts": {
     "languageDistribution": {
       "Python": 4,
@@ -22,8 +22,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 24242,
-          "forks": 683
+          "totalStars": 24256,
+          "forks": 682
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/15170113?v=4"
@@ -42,7 +42,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4300,
+          "totalStars": 4315,
           "forks": 437
         },
         "contributors": [
@@ -62,8 +62,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2711,
-          "forks": 176
+          "totalStars": 2718,
+          "forks": 178
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1215063?v=4"
@@ -74,6 +74,26 @@
       },
       {
         "rank": 4,
+        "name": "yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "language": {
+          "name": "Go",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 2267,
+          "forks": 384
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/1206493?v=4"
+        ],
+        "tags": [
+          "#Go"
+        ]
+      },
+      {
+        "rank": 5,
         "name": "khanhduytran0/3uFPSync",
         "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
         "language": {
@@ -82,7 +102,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2164,
+          "totalStars": 2165,
           "forks": 368
         },
         "contributors": [
@@ -93,7 +113,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "cvhris144/uncensored-ai-photo-video-generators",
         "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
         "language": {
@@ -102,7 +122,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2129,
+          "totalStars": 2150,
           "forks": 4
         },
         "contributors": [
@@ -110,26 +130,6 @@
         ],
         "tags": [
           "#Trending"
-        ]
-      },
-      {
-        "rank": 6,
-        "name": "yetone/alma",
-        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-        "language": {
-          "name": "Go",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2117,
-          "forks": 363
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/1206493?v=4"
-        ],
-        "tags": [
-          "#Go"
         ]
       },
       {
@@ -163,7 +163,7 @@
         "stats": {
           "todayStars": "-",
           "totalStars": 1559,
-          "forks": 19
+          "forks": 20
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/272185837?v=4"
@@ -182,7 +182,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1541,
+          "totalStars": 1543,
           "forks": 208
         },
         "contributors": [
@@ -224,7 +224,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4300,
+          "totalStars": 4315,
           "forks": 437
         },
         "contributors": [
@@ -244,7 +244,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2164,
+          "totalStars": 2165,
           "forks": 368
         },
         "contributors": [
@@ -265,7 +265,7 @@
         "stats": {
           "todayStars": "-",
           "totalStars": 1559,
-          "forks": 19
+          "forks": 20
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/272185837?v=4"
@@ -304,7 +304,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1123,
+          "totalStars": 1128,
           "forks": 68
         },
         "contributors": [
@@ -324,8 +324,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 791,
-          "forks": 23
+          "totalStars": 798,
+          "forks": 25
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/123828138?v=4"
@@ -364,7 +364,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 594,
+          "totalStars": 595,
           "forks": 15
         },
         "contributors": [
@@ -384,7 +384,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 550,
+          "totalStars": 551,
           "forks": 8
         },
         "contributors": [
@@ -426,7 +426,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 826,
+          "totalStars": 832,
           "forks": 62
         },
         "contributors": [
@@ -446,7 +446,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 813,
+          "totalStars": 821,
           "forks": 131
         },
         "contributors": [
@@ -466,7 +466,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 387,
+          "totalStars": 389,
           "forks": 49
         },
         "contributors": [
@@ -538,6 +538,26 @@
       },
       {
         "rank": 7,
+        "name": "cscsearching/ai-api-price-calculator",
+        "description": "AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 226,
+          "forks": 32
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/339449757?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 8,
         "name": "SaveRift/ViceExchange",
         "description": "ViceExchange by XenoRift · A free GTA VI story save editor for PS5 and Xbox X|S. Explore the apps or build your own in the browser playground.",
         "language": {
@@ -551,26 +571,6 @@
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/351472929?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 8,
-        "name": "cscsearching/ai-api-price-calculator",
-        "description": "AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 225,
-          "forks": 32
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/339449757?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -606,7 +606,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 208,
+          "totalStars": 210,
           "forks": 23
         },
         "contributors": [
@@ -669,7 +669,7 @@
         "stats": {
           "todayStars": "-",
           "totalStars": 361,
-          "forks": 45
+          "forks": 46
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263960269?v=4"
@@ -688,7 +688,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 345,
+          "totalStars": 349,
           "forks": 67
         },
         "contributors": [
@@ -709,7 +709,7 @@
         "stats": {
           "todayStars": "-",
           "totalStars": 307,
-          "forks": 24
+          "forks": 25
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/163614687?v=4"
@@ -728,7 +728,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 262,
+          "totalStars": 265,
           "forks": 16
         },
         "contributors": [
@@ -748,8 +748,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 122,
-          "forks": 65
+          "totalStars": 126,
+          "forks": 68
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/54094119?v=4"
@@ -788,7 +788,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 116,
+          "totalStars": 117,
           "forks": 13
         },
         "contributors": [
