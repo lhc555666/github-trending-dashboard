@@ -1,12 +1,11 @@
 {
-  "lastUpdate": "2026/12/25 05:19:05",
+  "lastUpdate": "2026/12/26 04:31:05",
   "charts": {
     "languageDistribution": {
-      "Python": 4,
-      "Swift": 1,
       "Go": 1,
-      "TypeScript": 1,
-      "HTML": 1
+      "Python": 5,
+      "Rust": 2,
+      "C": 1
     },
     "starGrowth": {}
   },
@@ -14,22 +13,22 @@
     "All": [
       {
         "rank": 1,
-        "name": "the-shop/mitnc",
-        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "name": "yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "language": {
-          "name": "Unknown",
+          "name": "Go",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 24256,
-          "forks": 682
+          "totalStars": 5210,
+          "forks": 843
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/15170113?v=4"
+          "https://avatars.githubusercontent.com/u/1206493?v=4"
         ],
         "tags": [
-          "#Trending"
+          "#Go"
         ]
       },
       {
@@ -42,8 +41,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4315,
-          "forks": 437
+          "totalStars": 4718,
+          "forks": 486
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/77522916?v=4"
@@ -54,66 +53,26 @@
       },
       {
         "rank": 3,
-        "name": "PycKamil/skyfall",
-        "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+        "name": "fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
         "language": {
-          "name": "Swift",
+          "name": "Rust",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2718,
-          "forks": 178
+          "totalStars": 3245,
+          "forks": 286
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/1215063?v=4"
+          "https://avatars.githubusercontent.com/u/47711797?v=4"
         ],
         "tags": [
-          "#Swift"
+          "#Rust"
         ]
       },
       {
         "rank": 4,
-        "name": "yetone/alma",
-        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-        "language": {
-          "name": "Go",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2267,
-          "forks": 384
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/1206493?v=4"
-        ],
-        "tags": [
-          "#Go"
-        ]
-      },
-      {
-        "rank": 5,
-        "name": "khanhduytran0/3uFPSync",
-        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2165,
-          "forks": 368
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/40482367?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 6,
         "name": "cvhris144/uncensored-ai-photo-video-generators",
         "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
         "language": {
@@ -122,8 +81,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2150,
-          "forks": 4
+          "totalStars": 2617,
+          "forks": 8
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/222454790?v=4"
@@ -133,27 +92,7 @@
         ]
       },
       {
-        "rank": 7,
-        "name": "Sudhendra/pretrain-index",
-        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-        "language": {
-          "name": "TypeScript",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1799,
-          "forks": 471
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/14111214?v=4"
-        ],
-        "tags": [
-          "#TypeScript"
-        ]
-      },
-      {
-        "rank": 8,
+        "rank": 5,
         "name": "vunokfertoas/codex-jailbreak",
         "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
         "language": {
@@ -162,8 +101,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1559,
-          "forks": 20
+          "totalStars": 1581,
+          "forks": 21
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/272185837?v=4"
@@ -173,27 +112,47 @@
         ]
       },
       {
-        "rank": 9,
-        "name": "RitOnchain/opentick",
-        "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+        "rank": 6,
+        "name": "adaptyteam/paywall-expert",
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
         "language": {
-          "name": "HTML",
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1204,
+          "forks": 72
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/54936237?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "whstudio123/ChipCell",
+        "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+        "language": {
+          "name": "C",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1543,
-          "forks": 208
+          "totalStars": 1203,
+          "forks": 240
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/184302462?v=4"
+          "https://avatars.githubusercontent.com/u/62082964?v=4"
         ],
         "tags": [
-          "#HTML"
+          "#C"
         ]
       },
       {
-        "rank": 10,
+        "rank": 8,
         "name": "khang99kl/ai-pentest",
         "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
         "language": {
@@ -202,11 +161,51 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1173,
-          "forks": 14
+          "totalStars": 1178,
+          "forks": 15
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/277680238?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "qybaihe/skyphone",
+        "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+        "language": {
+          "name": "Rust",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1164,
+          "forks": 176
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/137127051?v=4"
+        ],
+        "tags": [
+          "#Rust"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "thom-heinrich/piratecontextprotocol",
+        "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 952,
+          "forks": 35
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/123828138?v=4"
         ],
         "tags": [
           "#Python"
@@ -224,8 +223,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4315,
-          "forks": 437
+          "totalStars": 4718,
+          "forks": 486
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/77522916?v=4"
@@ -236,26 +235,6 @@
       },
       {
         "rank": 2,
-        "name": "khanhduytran0/3uFPSync",
-        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2165,
-          "forks": 368
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/40482367?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 3,
         "name": "vunokfertoas/codex-jailbreak",
         "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
         "language": {
@@ -264,11 +243,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1559,
-          "forks": 20
+          "totalStars": 1581,
+          "forks": 21
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/272185837?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "adaptyteam/paywall-expert",
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1204,
+          "forks": 72
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/54936237?v=4"
         ],
         "tags": [
           "#Python"
@@ -284,8 +283,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1173,
-          "forks": 14
+          "totalStars": 1178,
+          "forks": 15
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/277680238?v=4"
@@ -296,26 +295,6 @@
       },
       {
         "rank": 5,
-        "name": "adaptyteam/paywall-expert",
-        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 1128,
-          "forks": 68
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/54936237?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 6,
         "name": "thom-heinrich/piratecontextprotocol",
         "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
         "language": {
@@ -324,8 +303,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 798,
-          "forks": 25
+          "totalStars": 952,
+          "forks": 35
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/123828138?v=4"
@@ -335,7 +314,47 @@
         ]
       },
       {
+        "rank": 6,
+        "name": "Symbolia-Assurance/hybrid-cls-v2",
+        "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 944,
+          "forks": 89
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/336356087?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
         "rank": 7,
+        "name": "pingdotgg/t3os",
+        "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 826,
+          "forks": 50
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/89191727?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 8,
         "name": "binkljinokef/dsh-purge",
         "description": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
         "language": {
@@ -344,7 +363,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 723,
+          "totalStars": 819,
           "forks": 12
         },
         "contributors": [
@@ -355,27 +374,27 @@
         ]
       },
       {
-        "rank": 8,
-        "name": "context-dot-dev/slopsans",
-        "description": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+        "rank": 9,
+        "name": "cihataykas/talktofit-3d-exercises",
+        "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 595,
-          "forks": 15
+          "totalStars": 739,
+          "forks": 102
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/168444613?v=4"
+          "https://avatars.githubusercontent.com/u/5991381?v=4"
         ],
         "tags": [
           "#Python"
         ]
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "zeeekh35k/deepseek-pojia",
         "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
         "language": {
@@ -384,31 +403,11 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 551,
-          "forks": 8
+          "totalStars": 669,
+          "forks": 11
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/277678417?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 10,
-        "name": "houlong-xiong/Harmonic-Reasoning",
-        "description": "Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 548,
-          "forks": 6
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/176361402?v=4"
         ],
         "tags": [
           "#Python"
@@ -426,8 +425,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 832,
-          "forks": 62
+          "totalStars": 929,
+          "forks": 63
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/5335438?v=4"
@@ -438,19 +437,19 @@
       },
       {
         "rank": 2,
-        "name": "BreadJS/elnino",
-        "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
+        "name": "context-dot-dev/blood-browser",
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 821,
-          "forks": 131
+          "totalStars": 517,
+          "forks": 25
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/83626012?v=4"
+          "https://avatars.githubusercontent.com/u/168444613?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -466,8 +465,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 389,
-          "forks": 49
+          "totalStars": 432,
+          "forks": 54
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/191902165?v=4"
@@ -478,19 +477,19 @@
       },
       {
         "rank": 4,
-        "name": "tt-a1i/html-canvas",
-        "description": "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent.",
+        "name": "cscsearching/ai-api-price-calculator",
+        "description": "AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 301,
-          "forks": 20
+          "totalStars": 329,
+          "forks": 43
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/53142663?v=4"
+          "https://avatars.githubusercontent.com/u/339449757?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -506,8 +505,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 300,
-          "forks": 154
+          "totalStars": 327,
+          "forks": 168
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/335930424?v=4"
@@ -518,6 +517,26 @@
       },
       {
         "rank": 6,
+        "name": "aimrdy/dotta-experiments",
+        "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 316,
+          "forks": 12
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/223637923?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 7,
         "name": "startvoyager/project-genesis",
         "description": "Artificial life, digital evolution, and immersive 3D universes - built around the GPT-ADA creator architecture.",
         "language": {
@@ -526,7 +545,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 283,
+          "totalStars": 284,
           "forks": 26
         },
         "contributors": [
@@ -537,27 +556,27 @@
         ]
       },
       {
-        "rank": 7,
-        "name": "cscsearching/ai-api-price-calculator",
-        "description": "AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。",
+        "rank": 8,
+        "name": "jamdesignlab/voice-disco-codex",
+        "description": "Build disco tracks with spoken cues, humming, and vocals. A local music studio powered by Codex.",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 226,
-          "forks": 32
+          "totalStars": 247,
+          "forks": 237
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/339449757?v=4"
+          "https://avatars.githubusercontent.com/u/229368226?v=4"
         ],
         "tags": [
           "#JavaScript"
         ]
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "SaveRift/ViceExchange",
         "description": "ViceExchange by XenoRift · A free GTA VI story save editor for PS5 and Xbox X|S. Explore the apps or build your own in the browser playground.",
         "language": {
@@ -577,40 +596,20 @@
         ]
       },
       {
-        "rank": 9,
-        "name": "rafaelvieiradelima/poseidons-kiss",
-        "description": "Take a shit as you should.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 215,
-          "forks": 0
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/78053458?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
         "rank": 10,
-        "name": "xllmApp/xllm-model-guide",
-        "description": "xllm.app API 中转：13 个模型、200 并发、1M 上下文、OpenAI/Anthropic 兼容、公开价格、6 个 Abliterated 模型分组。 / xllm.app API relay: 13 models, 200 concurrency, 1M context, OpenAI/Anthropic APIs, public pricing, 6 Abliterated groups.",
+        "name": "eymenhuda/elnino-autoloader",
+        "description": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
         "language": {
           "name": "JavaScript",
           "color": "text-yellow-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 210,
-          "forks": 23
+          "totalStars": 220,
+          "forks": 11
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/363849123?v=4"
+          "https://avatars.githubusercontent.com/u/67499317?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -628,8 +627,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 489,
-          "forks": 28
+          "totalStars": 511,
+          "forks": 29
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/44366293?v=4"
@@ -640,19 +639,19 @@
       },
       {
         "rank": 2,
-        "name": "dodoflump/K2XPC",
-        "description": "Killzone 2 running natively on Windows, Linux and Steam Deck, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign and Skirmish, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
+        "name": "Meenic/firing-order",
+        "description": "Engines you can drive from your terminal. Every sound is simulated live in C++",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 388,
-          "forks": 12
+          "totalStars": 434,
+          "forks": 75
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/57812607?v=4"
+          "https://avatars.githubusercontent.com/u/85169401?v=4"
         ],
         "tags": [
           "#C++"
@@ -668,8 +667,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 361,
-          "forks": 46
+          "totalStars": 369,
+          "forks": 49
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/263960269?v=4"
@@ -680,26 +679,6 @@
       },
       {
         "rank": 4,
-        "name": "Meenic/firing-order",
-        "description": "Engines you can drive from your terminal. Every sound is simulated live in C++",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 349,
-          "forks": 67
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/85169401?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 5,
         "name": "mihawk-99/PS5_Mariachii",
         "description": "Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.",
         "language": {
@@ -708,7 +687,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 307,
+          "totalStars": 317,
           "forks": 25
         },
         "contributors": [
@@ -719,27 +698,27 @@
         ]
       },
       {
-        "rank": 6,
-        "name": "lyfiiu/FluidCursor",
-        "description": "Ultra-smooth C++23 desktop dynamic morphing cursor & fluid trail (CPU/GPU tile SDF, 8 languages, Win10/11 + macOS Swift/Metal)",
+        "rank": 5,
+        "name": "Fluxdeskk/FluxDesk",
+        "description": "Free, open-source remote desktop for Windows, macOS and Linux. No account needed, encrypted end to end. Sharp text and quick response even on slow connections, with files, sound, SSH and a Teams server you run yourself.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 265,
+          "totalStars": 161,
           "forks": 16
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/90131324?v=4"
+          "https://avatars.githubusercontent.com/u/370684931?v=4"
         ],
         "tags": [
           "#C++"
         ]
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "XiaoMiku01/allplay-tesla",
         "description": "暂无描述",
         "language": {
@@ -748,8 +727,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 126,
-          "forks": 68
+          "totalStars": 147,
+          "forks": 73
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/54094119?v=4"
@@ -759,20 +738,40 @@
         ]
       },
       {
-        "rank": 8,
-        "name": "TheRealAfsan/Enter-the-Matrix-Remastered",
-        "description": "Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your own game.",
+        "rank": 7,
+        "name": "Swordpdf/PS5SX3",
+        "description": "Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 121,
-          "forks": 3
+          "totalStars": 134,
+          "forks": 4
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/278203372?v=4"
+          "https://avatars.githubusercontent.com/u/201261494?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "momusdigital/f4_decomp",
+        "description": "Fallout 4 decompilation: source only, bring your own copy of the game",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 133,
+          "forks": 22
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/345077781?v=4"
         ],
         "tags": [
           "#C++"
@@ -780,19 +779,19 @@
       },
       {
         "rank": 9,
-        "name": "mccding/Snapdragon8Elite-Hackintosh",
-        "description": "Native macOS 27 on Snapdragon 8 Elite (Xiaomi Pad 8 Pro / SM8750) — zero-translation Adreno 830 Metal",
+        "name": "rpinho/coital-bench",
+        "description": "COITAL-BENCH v3.0: Strictly blind clinical biomechanics arena across 29 frontier AI models from 8 US and Chinese labs",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 117,
-          "forks": 13
+          "totalStars": 127,
+          "forks": 14
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/23079978?v=4"
+          "https://avatars.githubusercontent.com/u/5203934?v=4"
         ],
         "tags": [
           "#C++"
@@ -800,19 +799,19 @@
       },
       {
         "rank": 10,
-        "name": "OminousIndustries/gridlock-02",
-        "description": "GRIDLOCK '02 — Skate, ride and drive through New York City in 2002. An open-world macOS game in a single C++17 file from Bijan Bowen’s Claude Opus 5.6 test.",
+        "name": "rysana-os/ftlc",
+        "description": "FTLC is a C and C++ compiler",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 109,
-          "forks": 54
+          "totalStars": 127,
+          "forks": 7
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/152263032?v=4"
+          "https://avatars.githubusercontent.com/u/342216017?v=4"
         ],
         "tags": [
           "#C++"
