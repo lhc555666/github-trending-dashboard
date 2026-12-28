@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/28 04:41:45",
+  "lastUpdate": "2026/12/28 05:35:43",
   "charts": {
     "languageDistribution": {
       "Rust": 1,
@@ -24,8 +24,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 9139,
-          "forks": 963
+          "totalStars": 9224,
+          "forks": 967
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/47711797?v=4"
@@ -44,8 +44,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 7138,
-          "forks": 1103
+          "totalStars": 7181,
+          "forks": 1112
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1206493?v=4"
@@ -64,8 +64,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 4775,
-          "forks": 247
+          "totalStars": 4805,
+          "forks": 251
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/66570915?v=4"
@@ -84,8 +84,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3452,
-          "forks": 241
+          "totalStars": 3488,
+          "forks": 243
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/168444613?v=4"
@@ -104,7 +104,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3043,
+          "totalStars": 3060,
           "forks": 5
         },
         "contributors": [
@@ -144,7 +144,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2559,
+          "totalStars": 2585,
           "forks": 4
         },
         "contributors": [
@@ -164,7 +164,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1707,
+          "totalStars": 1713,
           "forks": 107
         },
         "contributors": [
@@ -197,15 +197,15 @@
       {
         "rank": 10,
         "name": "everettjf/PocketNT",
-        "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1376,
-          "forks": 96
+          "totalStars": 1392,
+          "forks": 99
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1665109?v=4"
@@ -226,8 +226,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1357,
-          "forks": 219
+          "totalStars": 1366,
+          "forks": 220
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/5991381?v=4"
@@ -266,7 +266,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1239,
+          "totalStars": 1240,
           "forks": 77
         },
         "contributors": [
@@ -286,7 +286,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1095,
+          "totalStars": 1096,
           "forks": 105
         },
         "contributors": [
@@ -298,6 +298,26 @@
       },
       {
         "rank": 5,
+        "name": "zeeekh35k/deepseek-pojia",
+        "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 910,
+          "forks": 19
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/277678417?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 6,
         "name": "ashhart/HKV",
         "description": "HorizonKV",
         "language": {
@@ -306,7 +326,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 726,
+          "totalStars": 733,
           "forks": 76
         },
         "contributors": [
@@ -317,7 +337,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "context-dot-dev/slopsans",
         "description": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
         "language": {
@@ -337,26 +357,6 @@
         ]
       },
       {
-        "rank": 7,
-        "name": "zeeekh35k/deepseek-pojia",
-        "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 716,
-          "forks": 19
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/277678417?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
         "rank": 8,
         "name": "OnlyTerp/TerpPilot",
         "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
@@ -366,8 +366,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 667,
-          "forks": 86
+          "totalStars": 672,
+          "forks": 87
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/121772140?v=4"
@@ -386,7 +386,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 603,
+          "totalStars": 604,
           "forks": 80
         },
         "contributors": [
@@ -428,8 +428,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3452,
-          "forks": 241
+          "totalStars": 3488,
+          "forks": 243
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/168444613?v=4"
@@ -448,8 +448,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1266,
-          "forks": 167
+          "totalStars": 1348,
+          "forks": 177
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/373443172?v=4"
@@ -468,7 +468,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1132,
+          "totalStars": 1149,
           "forks": 4
         },
         "contributors": [
@@ -480,26 +480,6 @@
       },
       {
         "rank": 4,
-        "name": "devzeroo/PacketTriage",
-        "description": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 658,
-          "forks": 6
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/13603669?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 5,
         "name": "AgentlyLabs/OpenFactory",
         "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
         "language": {
@@ -508,11 +488,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 644,
-          "forks": 65
+          "totalStars": 674,
+          "forks": 71
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/244372327?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "devzeroo/PacketTriage",
+        "description": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 669,
+          "forks": 6
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/13603669?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -528,7 +528,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 557,
+          "totalStars": 560,
           "forks": 61
         },
         "contributors": [
@@ -548,7 +548,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 518,
+          "totalStars": 520,
           "forks": 35
         },
         "contributors": [
@@ -568,7 +568,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 401,
+          "totalStars": 402,
           "forks": 21
         },
         "contributors": [
@@ -588,7 +588,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 399,
+          "totalStars": 402,
           "forks": 50
         },
         "contributors": [
@@ -630,7 +630,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1707,
+          "totalStars": 1713,
           "forks": 107
         },
         "contributors": [
@@ -643,15 +643,15 @@
       {
         "rank": 2,
         "name": "everettjf/PocketNT",
-        "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1376,
-          "forks": 96
+          "totalStars": 1392,
+          "forks": 99
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1665109?v=4"
@@ -670,7 +670,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 505,
+          "totalStars": 506,
           "forks": 93
         },
         "contributors": [
@@ -690,7 +690,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 316,
+          "totalStars": 318,
           "forks": 39
         },
         "contributors": [
@@ -710,7 +710,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 197,
+          "totalStars": 201,
           "forks": 30
         },
         "contributors": [
@@ -770,8 +770,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 177,
-          "forks": 13
+          "totalStars": 185,
+          "forks": 14
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/68546545?v=4"
@@ -790,7 +790,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 172,
+          "totalStars": 173,
           "forks": 7
         },
         "contributors": [
@@ -810,7 +810,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 133,
+          "totalStars": 134,
           "forks": 2
         },
         "contributors": [
