@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/30 04:52:16",
+  "lastUpdate": "2026/12/30 05:41:11",
   "charts": {
     "languageDistribution": {
       "Rust": 1,
@@ -24,8 +24,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 12283,
-          "forks": 1356
+          "totalStars": 12337,
+          "forks": 1355
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/47711797?v=4"
@@ -44,8 +44,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 8102,
-          "forks": 1288
+          "totalStars": 8111,
+          "forks": 1290
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1206493?v=4"
@@ -64,8 +64,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 7019,
-          "forks": 402
+          "totalStars": 7047,
+          "forks": 411
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/66570915?v=4"
@@ -84,8 +84,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5047,
-          "forks": 378
+          "totalStars": 5071,
+          "forks": 379
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/168444613?v=4"
@@ -104,8 +104,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2602,
-          "forks": 314
+          "totalStars": 2660,
+          "forks": 321
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/79736504?v=4"
@@ -124,8 +124,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2584,
-          "forks": 169
+          "totalStars": 2622,
+          "forks": 171
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1665109?v=4"
@@ -136,26 +136,6 @@
       },
       {
         "rank": 7,
-        "name": "rysana-os/ftlc",
-        "description": "FTLC is a C and C++ compiler",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2074,
-          "forks": 131
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/342216017?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 8,
         "name": "andrew-babo/gflow4ai",
         "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
         "language": {
@@ -164,7 +144,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2073,
+          "totalStars": 2081,
           "forks": 48
         },
         "contributors": [
@@ -172,6 +152,26 @@
         ],
         "tags": [
           "#TypeScript"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "rysana-os/ftlc",
+        "description": "FTLC is a C and C++ compiler",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 2078,
+          "forks": 131
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/342216017?v=4"
+        ],
+        "tags": [
+          "#C++"
         ]
       },
       {
@@ -204,8 +204,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1776,
-          "forks": 158
+          "totalStars": 1829,
+          "forks": 164
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/119187792?v=4"
@@ -246,7 +246,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1135,
+          "totalStars": 1136,
           "forks": 108
         },
         "contributors": [
@@ -266,7 +266,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 812,
+          "totalStars": 813,
           "forks": 84
         },
         "contributors": [
@@ -286,7 +286,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 712,
+          "totalStars": 714,
           "forks": 126
         },
         "contributors": [
@@ -306,7 +306,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 695,
+          "totalStars": 705,
           "forks": 61
         },
         "contributors": [
@@ -326,7 +326,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 626,
+          "totalStars": 627,
           "forks": 84
         },
         "contributors": [
@@ -346,8 +346,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 482,
-          "forks": 150
+          "totalStars": 485,
+          "forks": 152
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/88097486?v=4"
@@ -366,7 +366,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 470,
+          "totalStars": 472,
           "forks": 24
         },
         "contributors": [
@@ -406,7 +406,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 402,
+          "totalStars": 411,
           "forks": 67
         },
         "contributors": [
@@ -428,8 +428,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 5047,
-          "forks": 378
+          "totalStars": 5071,
+          "forks": 379
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/168444613?v=4"
@@ -468,7 +468,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1209,
+          "totalStars": 1215,
           "forks": 155
         },
         "contributors": [
@@ -488,7 +488,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 682,
+          "totalStars": 683,
           "forks": 47
         },
         "contributors": [
@@ -528,7 +528,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 518,
+          "totalStars": 520,
           "forks": 71
         },
         "contributors": [
@@ -548,8 +548,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 473,
-          "forks": 64
+          "totalStars": 481,
+          "forks": 66
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/332392693?v=4"
@@ -630,8 +630,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2584,
-          "forks": 169
+          "totalStars": 2622,
+          "forks": 171
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1665109?v=4"
@@ -650,7 +650,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2074,
+          "totalStars": 2078,
           "forks": 131
         },
         "contributors": [
@@ -670,8 +670,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 652,
-          "forks": 33
+          "totalStars": 675,
+          "forks": 36
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/5637479?v=4"
@@ -690,8 +690,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 405,
-          "forks": 51
+          "totalStars": 407,
+          "forks": 52
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/68546545?v=4"
@@ -710,7 +710,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 289,
+          "totalStars": 290,
           "forks": 10
         },
         "contributors": [
@@ -730,7 +730,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 275,
+          "totalStars": 276,
           "forks": 11
         },
         "contributors": [
@@ -790,7 +790,7 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 193,
+          "totalStars": 194,
           "forks": 4
         },
         "contributors": [
