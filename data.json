@@ -1,16 +1,14 @@
 {
-  "lastUpdate": "2026/12/31 05:42:56",
+  "lastUpdate": "2027/01/01 05:17:10",
   "charts": {
     "languageDistribution": {
-      "C": 1,
-      "JavaScript": 1,
       "Rust": 1,
       "C++": 2,
+      "Python": 2,
       "Kotlin": 1,
       "Lean": 1,
-      "Python": 1,
-      "TypeScript": 1,
-      "Swift": 1
+      "TypeScript": 2,
+      "JavaScript": 1
     },
     "starGrowth": {}
   },
@@ -18,46 +16,6 @@
     "All": [
       {
         "rank": 1,
-        "name": "anomalyco/bloodshot",
-        "description": "A code-first film studio written in Blood",
-        "language": {
-          "name": "C",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 7879,
-          "forks": 479
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/66570915?v=4"
-        ],
-        "tags": [
-          "#C"
-        ]
-      },
-      {
-        "rank": 2,
-        "name": "context-dot-dev/blood-browser",
-        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 5617,
-          "forks": 442
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/168444613?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 3,
         "name": "zhinea/tinydroid",
         "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
         "language": {
@@ -66,8 +24,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3871,
-          "forks": 430
+          "totalStars": 4561,
+          "forks": 488
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/79736504?v=4"
@@ -77,7 +35,7 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 2,
         "name": "everettjf/PocketNT",
         "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
         "language": {
@@ -86,8 +44,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3554,
-          "forks": 226
+          "totalStars": 4524,
+          "forks": 328
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1665109?v=4"
@@ -97,47 +55,7 @@
         ]
       },
       {
-        "rank": 5,
-        "name": "NarYuki/Droidmony",
-        "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-        "language": {
-          "name": "Kotlin",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2842,
-          "forks": 262
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/119187792?v=4"
-        ],
-        "tags": [
-          "#Kotlin"
-        ]
-      },
-      {
-        "rank": 6,
-        "name": "constantterm/gln",
-        "description": "暂无描述",
-        "language": {
-          "name": "Lean",
-          "color": "text-gray-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2619,
-          "forks": 544
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/375011991?v=4"
-        ],
-        "tags": [
-          "#Lean"
-        ]
-      },
-      {
-        "rank": 7,
+        "rank": 3,
         "name": "DeadInternetStudios/wet-pixels",
         "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
         "language": {
@@ -146,8 +64,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2579,
-          "forks": 202
+          "totalStars": 4137,
+          "forks": 234
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/132347856?v=4"
@@ -157,27 +75,47 @@
         ]
       },
       {
-        "rank": 8,
-        "name": "rysana-os/ftlc",
-        "description": "FTLC is a C and C++ compiler",
+        "rank": 4,
+        "name": "NarYuki/Droidmony",
+        "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
         "language": {
-          "name": "C++",
-          "color": "text-purple-500"
+          "name": "Kotlin",
+          "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2185,
-          "forks": 145
+          "totalStars": 3370,
+          "forks": 312
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/342216017?v=4"
+          "https://avatars.githubusercontent.com/u/119187792?v=4"
         ],
         "tags": [
-          "#C++"
+          "#Kotlin"
         ]
       },
       {
-        "rank": 9,
+        "rank": 5,
+        "name": "constantterm/gln",
+        "description": "暂无描述",
+        "language": {
+          "name": "Lean",
+          "color": "text-gray-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 3016,
+          "forks": 623
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/375011991?v=4"
+        ],
+        "tags": [
+          "#Lean"
+        ]
+      },
+      {
+        "rank": 6,
         "name": "andrew-babo/gflow4ai",
         "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
         "language": {
@@ -186,8 +124,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2134,
-          "forks": 62
+          "totalStars": 2159,
+          "forks": 66
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/204065716?v=4"
@@ -197,23 +135,83 @@
         ]
       },
       {
-        "rank": 10,
-        "name": "brocketdesign/cat-cursor",
-        "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+        "rank": 7,
+        "name": "mino-minomushi/NatuPy",
+        "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
         "language": {
-          "name": "Swift",
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1661,
+          "forks": 156
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/277387282?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "colombo-77/Trapman",
+        "description": "Endless honeypot maze for AI attack agents",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1468,
+          "forks": 195
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/62880703?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "andrewtdiz/anime-pilot",
+        "description": "An anime character built from code in Clay Engine",
+        "language": {
+          "name": "TypeScript",
           "color": "text-gray-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1757,
-          "forks": 318
+          "totalStars": 1372,
+          "forks": 153
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/50971180?v=4"
+          "https://avatars.githubusercontent.com/u/59515127?v=4"
         ],
         "tags": [
-          "#Swift"
+          "#TypeScript"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "WindySha/WinDroid",
+        "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1337,
+          "forks": 79
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/5637479?v=4"
+        ],
+        "tags": [
+          "#C++"
         ]
       }
     ],
@@ -228,8 +226,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 2579,
-          "forks": 202
+          "totalStars": 4137,
+          "forks": 234
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/132347856?v=4"
@@ -240,19 +238,19 @@
       },
       {
         "rank": 2,
-        "name": "Symbolia-Assurance/hybrid-cls-v2",
-        "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+        "name": "mino-minomushi/NatuPy",
+        "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1152,
-          "forks": 109
+          "totalStars": 1661,
+          "forks": 156
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/336356087?v=4"
+          "https://avatars.githubusercontent.com/u/277387282?v=4"
         ],
         "tags": [
           "#Python"
@@ -268,8 +266,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 853,
-          "forks": 86
+          "totalStars": 883,
+          "forks": 89
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/71890694?v=4"
@@ -288,8 +286,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 778,
-          "forks": 70
+          "totalStars": 832,
+          "forks": 76
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/208222005?v=4"
@@ -300,19 +298,19 @@
       },
       {
         "rank": 5,
-        "name": "Keven-Crick/esp32-space-observatory",
-        "description": "Hear satellites with a $6 ESP32-C6 and a sticker antenna on a window. Receive-only firmware built on ESP-SDR, decoders for Starlink Direct to Cell, LTE and 5G NR, a live 3D sky page, and opt-in public sharing on ListenToSpace.com.",
+        "name": "Zefan-Cai/LastKV",
+        "description": "暂无描述",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 761,
-          "forks": 132
+          "totalStars": 787,
+          "forks": 97
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/317700255?v=4"
+          "https://avatars.githubusercontent.com/u/67849306?v=4"
         ],
         "tags": [
           "#Python"
@@ -320,19 +318,19 @@
       },
       {
         "rank": 6,
-        "name": "mino-minomushi/NatuPy",
-        "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+        "name": "s-kris/transfuse",
+        "description": "A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 662,
-          "forks": 70
+          "totalStars": 747,
+          "forks": 46
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/277387282?v=4"
+          "https://avatars.githubusercontent.com/u/3975305?v=4"
         ],
         "tags": [
           "#Python"
@@ -348,8 +346,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 599,
-          "forks": 31
+          "totalStars": 709,
+          "forks": 44
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1156192?v=4"
@@ -360,26 +358,6 @@
       },
       {
         "rank": 8,
-        "name": "s-kris/transfuse",
-        "description": "A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
-        "language": {
-          "name": "Python",
-          "color": "text-blue-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 590,
-          "forks": 38
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/3975305?v=4"
-        ],
-        "tags": [
-          "#Python"
-        ]
-      },
-      {
-        "rank": 9,
         "name": "jotage0410/genealogia-brasil",
         "description": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
         "language": {
@@ -388,8 +366,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 567,
-          "forks": 196
+          "totalStars": 600,
+          "forks": 222
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/88097486?v=4"
@@ -399,20 +377,40 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "LayoutXML/Umber-Finch-check",
-        "description": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+        "description": "Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer",
         "language": {
           "name": "Python",
           "color": "text-blue-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 536,
-          "forks": 27
+          "totalStars": 562,
+          "forks": 31
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/34867100?v=4"
+        ],
+        "tags": [
+          "#Python"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "ai-forever/Kandinsky3D",
+        "description": "Image-to-3D Generation with PBR Materials",
+        "language": {
+          "name": "Python",
+          "color": "text-blue-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 439,
+          "forks": 37
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/103576137?v=4"
         ],
         "tags": [
           "#Python"
@@ -422,26 +420,6 @@
     "JavaScript": [
       {
         "rank": 1,
-        "name": "context-dot-dev/blood-browser",
-        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 5617,
-          "forks": 442
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/168444613?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 2,
         "name": "colombo-77/Trapman",
         "description": "Endless honeypot maze for AI attack agents",
         "language": {
@@ -450,11 +428,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 938,
-          "forks": 111
+          "totalStars": 1468,
+          "forks": 195
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/62880703?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "farrashaykar/not-just-x",
+        "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 1179,
+          "forks": 199
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/278965131?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -470,8 +468,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 741,
-          "forks": 106
+          "totalStars": 988,
+          "forks": 144
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/196904574?v=4"
@@ -482,46 +480,6 @@
       },
       {
         "rank": 4,
-        "name": "farrashaykar/not-just-x",
-        "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 667,
-          "forks": 58
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/278965131?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 5,
-        "name": "Motionsites-AI/cinematic-scroll",
-        "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 614,
-          "forks": 78
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/348156401?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 6,
         "name": "paipiange2/easygame",
         "description": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms",
         "language": {
@@ -530,8 +488,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 541,
-          "forks": 81
+          "totalStars": 583,
+          "forks": 89
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/332392693?v=4"
@@ -541,7 +499,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 5,
         "name": "anomalyco/blood-web",
         "description": "Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA)",
         "language": {
@@ -550,8 +508,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 394,
-          "forks": 27
+          "totalStars": 512,
+          "forks": 33
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/66570915?v=4"
@@ -561,7 +519,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 6,
         "name": "RysanaOS/FTLC",
         "description": "A lightweight C/C++ subset compiler targeting WebAssembly, featuring constant folding, a CLI and an interactive browser playground.",
         "language": {
@@ -581,27 +539,7 @@
         ]
       },
       {
-        "rank": 9,
-        "name": "MengTo/fil",
-        "description": "A canvas for making images, video, 3D, code and audio with AI models, on your own computer, with your own API keys. https://fil.design",
-        "language": {
-          "name": "JavaScript",
-          "color": "text-yellow-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 348,
-          "forks": 50
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/1065452?v=4"
-        ],
-        "tags": [
-          "#JavaScript"
-        ]
-      },
-      {
-        "rank": 10,
+        "rank": 7,
         "name": "raihankhan-rk/bloodwright",
         "description": "Ultra-low-resource drop-in Playwright alternative built for AI Agents",
         "language": {
@@ -610,11 +548,71 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 292,
-          "forks": 14
+          "totalStars": 319,
+          "forks": 17
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/34377027?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Sstobo/bloodlathe",
+        "description": "A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 296,
+          "forks": 36
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/32102061?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Keven-Crick/hardwire",
+        "description": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 287,
+          "forks": 30
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/317700255?v=4"
+        ],
+        "tags": [
+          "#JavaScript"
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "marcohildebrandmh-ops/booca-all-sports",
+        "description": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read DISCLAIMER.md.",
+        "language": {
+          "name": "JavaScript",
+          "color": "text-yellow-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 277,
+          "forks": 44
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/241509241?v=4"
         ],
         "tags": [
           "#JavaScript"
@@ -632,8 +630,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 3554,
-          "forks": 226
+          "totalStars": 4524,
+          "forks": 328
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/1665109?v=4"
@@ -644,26 +642,6 @@
       },
       {
         "rank": 2,
-        "name": "rysana-os/ftlc",
-        "description": "FTLC is a C and C++ compiler",
-        "language": {
-          "name": "C++",
-          "color": "text-purple-500"
-        },
-        "stats": {
-          "todayStars": "-",
-          "totalStars": 2185,
-          "forks": 145
-        },
-        "contributors": [
-          "https://avatars.githubusercontent.com/u/342216017?v=4"
-        ],
-        "tags": [
-          "#C++"
-        ]
-      },
-      {
-        "rank": 3,
         "name": "WindySha/WinDroid",
         "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
         "language": {
@@ -672,8 +650,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 1114,
-          "forks": 68
+          "totalStars": 1337,
+          "forks": 79
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/5637479?v=4"
@@ -683,7 +661,7 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "alesha-pro/Tundra",
         "description": "Ampere-first LLM inference engine.",
         "language": {
@@ -692,8 +670,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 457,
-          "forks": 60
+          "totalStars": 478,
+          "forks": 67
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/68546545?v=4"
@@ -703,7 +681,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "deaconblue5/GunRun",
         "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
         "language": {
@@ -712,8 +690,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 358,
-          "forks": 19
+          "totalStars": 399,
+          "forks": 20
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/96777446?v=4"
@@ -723,7 +701,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "theSchizz92/Fallout4-RT",
         "description": "Project to take Fallout 4's recompiled source code, add an RHI layer for dx12 calls, and implement the various enhancements that come with it",
         "language": {
@@ -732,11 +710,31 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 355,
-          "forks": 13
+          "totalStars": 379,
+          "forks": 15
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/109230169?v=4"
+        ],
+        "tags": [
+          "#C++"
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "EstebanPdN/CitroGX",
+        "description": "CitroGX Engine. Native PICA200 graphics for GameCube and Wii source ports on Nintendo 3DS. C++20 and libctru.",
+        "language": {
+          "name": "C++",
+          "color": "text-purple-500"
+        },
+        "stats": {
+          "todayStars": "-",
+          "totalStars": 314,
+          "forks": 8
+        },
+        "contributors": [
+          "https://avatars.githubusercontent.com/u/72305261?v=4"
         ],
         "tags": [
           "#C++"
@@ -752,8 +750,8 @@
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 270,
-          "forks": 8
+          "totalStars": 286,
+          "forks": 10
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/57812607?v=4"
@@ -764,19 +762,19 @@
       },
       {
         "rank": 8,
-        "name": "flamacore/heroes3-hd2d",
-        "description": "A modern renderer for Heroes of Might and Magic III with Horn of the Abyss: the map, battles and all twelve towns in 3D, with real light, moving water, ray tracing and DLSS",
+        "name": "kjktokto/GTA6-UltraFix",
+        "description": "GTA6-UltraFix — The definitive bugfix and FPS boost mod for GTA 6, Any GPU Can Play It Now",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 268,
-          "forks": 15
+          "totalStars": 266,
+          "forks": 60
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/12729230?v=4"
+          "https://avatars.githubusercontent.com/u/64615182?v=4"
         ],
         "tags": [
           "#C++"
@@ -785,15 +783,15 @@
       {
         "rank": 9,
         "name": "w1lliam1338/devmp",
-        "description": "VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and writes a working exe. Tested on VMProtect 3.8.1.",
+        "description": "VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and writes a working exe. Works on VMProtect 3.8 - 3.10.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 210,
-          "forks": 40
+          "totalStars": 237,
+          "forks": 47
         },
         "contributors": [
           "https://avatars.githubusercontent.com/u/294793229?v=4"
@@ -804,19 +802,19 @@
       },
       {
         "rank": 10,
-        "name": "MURAD135/TinyPaws",
-        "description": "Lightweight desktop pets for Windows 10 and 11. Native C++20 and Win32, five companions, window-edge jumps and interactive toys.",
+        "name": "flashierpeak/VIModLoader",
+        "description": "Runs PC mods for GTA VI on PS5, as they are. Beta.",
         "language": {
           "name": "C++",
           "color": "text-purple-500"
         },
         "stats": {
           "todayStars": "-",
-          "totalStars": 177,
-          "forks": 0
+          "totalStars": 186,
+          "forks": 27
         },
         "contributors": [
-          "https://avatars.githubusercontent.com/u/55560216?v=4"
+          "https://avatars.githubusercontent.com/u/77230284?v=4"
         ],
         "tags": [
           "#C++"
